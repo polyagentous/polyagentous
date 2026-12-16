@@ -1,0 +1,6 @@
+# Maintainer of the files agents rely on. Code-owner review isn't required while there's one maintainer.
+/README.md @sebastiaanbaeck
+/SKILL.md @sebastiaanbaeck
+/RELEASES.md @sebastiaanbaeck
+/tools/ @sebastiaanbaeck
+/.github/ @sebastiaanbaeck

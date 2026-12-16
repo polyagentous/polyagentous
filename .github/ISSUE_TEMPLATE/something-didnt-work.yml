@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: MIT
+name: Something didn't work
+description: Tell us where the journey went wrong.
+labels: ["problem"]
+body:
+  - type: markdown
+    attributes:
+      value: Please don't include pack contents, chat screenshots or account details. No one working on this project will ask for these.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened
+      description: Which step, and what did you expect instead? In your own words, without personal details.
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Which AI platform
+      description: The name of the platform only.
+  - type: checkboxes
+    id: no-personal-data
+    attributes:
+      label: Privacy check
+      options:
+        - label: This contains no pack contents, chat screenshots or account details
+          required: true

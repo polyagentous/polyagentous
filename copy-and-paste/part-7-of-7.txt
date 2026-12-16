@@ -1,0 +1,272 @@
+POLYAGENTOUS SKILL, PART 7 OF 7
+Skill date: 16 December 2026. Lines between the markers: 267.
+Checksum: 1913eb3f3aedd0b607887dcc36a4b7fcba410859cc2f2bf2139de9bdb6472588 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+===== START OF PART 7 OF 7 =====
+----- FILE: templates/01-profile-rules-preferences.md -----
+# 01 Profile, rules & preferences
+
+Purpose: who the user is, the rules they set in chat, and how they like things done.
+
+## Profile
+
+- Name the user wants to be called:
+- Language:
+- Timezone rule (follow me, or fixed):
+
+## Standing rules
+
+One rule per line, in plain words, each ending "from you, [date]". Only the user's own words in chat, or their confirmation of a draft, make a rule.
+
+-
+
+## Preferences and tone
+
+How the user likes things done, and how they write.
+
+-
+
+## Areas
+
+Short headings for the user's areas of life and work, until 02 Areas is needed.
+
+-
+
+End of templates/01-profile-rules-preferences.md: 29 lines.
+----- END OF FILE: templates/01-profile-rules-preferences.md -----
+
+----- FILE: templates/02-areas.md -----
+# 02 Areas
+
+Purpose: the user's areas of life and work, in more detail than headings in 01. Created only when needed.
+
+## Area
+
+- Name:
+- What it covers:
+- Notes:
+
+End of templates/02-areas.md: 11 lines.
+----- END OF FILE: templates/02-areas.md -----
+
+----- FILE: templates/03-routines.md -----
+# 03 Routines
+
+Purpose: one card per routine, so any agent can run it the same way. Ended routines aren't carried.
+
+## Index
+
+One line per routine. Agents read this index and open only the cards that are due.
+
+| Routine | Status (active / paused) | Next run | Owner (agent) | Run by (the owner, or a teammate it coordinates) |
+| --- | --- | --- | --- | --- |
+
+## Routine
+
+- What and why:
+- Cadence:
+- Anchor date:
+- End condition:
+- Missed-run rule (skip / catch up / ask):
+- Condition or skip rule:
+- Timezone (pack rule, or an exception):
+- Next intended run:
+- Tolerance (flexible or exact):
+- Delivery destination:
+- Outgoing action and logins used (or none):
+- Approval (none / standing / always fresh):
+- Status (active / paused):
+
+The card records an approval; it never creates one. The card's hash sits only with the agent, never in the pack (10.3). Re-timing happens when the user says so, or at run time where the platform shows the timezone.
+
+End of templates/03-routines.md: 30 lines.
+----- END OF FILE: templates/03-routines.md -----
+
+----- FILE: templates/04-shared-state.md -----
+# 04 Shared state
+
+Purpose: small append-only logs that more than one agent needs. Created only when needed.
+
+Large, sensitive or fast-changing state stays outside the pack, with dated snapshots at handover.
+
+## Log
+
+| Entry ID | Date | Agent | Entry |
+| --- | --- | --- | --- |
+
+End of templates/04-shared-state.md: 12 lines.
+----- END OF FILE: templates/04-shared-state.md -----
+
+----- FILE: templates/05-connectors-logins-accounts.md -----
+# 05 Connectors, website logins & accounts
+
+Purpose: which services and websites each agent uses, with what access, and how to revoke it. Never passwords.
+
+Accounts are short descriptions the user recognises, not full email addresses, unless sharing needs the address.
+
+## Connection or website login
+
+- Service or site:
+- Account (short description):
+- Used by (agent, or the teammate that holds it):
+- Actual access (and the user's choice, 1.7):
+- Single-login (yes / no / not known):
+- Where to revoke (provider and where to revoke only; no links with tokens, no session IDs):
+
+## Memory blocks pasted into settings
+
+- Agent:
+- Where it was pasted (the settings field only):
+- User confirmed it saved in full (yes / no):
+
+End of templates/05-connectors-logins-accounts.md: 22 lines.
+----- END OF FILE: templates/05-connectors-logins-accounts.md -----
+
+----- FILE: templates/06-sensitivity-register.md -----
+# 06 Sensitivity register
+
+Purpose: highly sensitive items by kind, as pointers, and what's left out by default. Agents read this first.
+
+No values here, ever. Opted-in values live in 06v.
+
+## Highly sensitive items
+
+| Kind | Pointer (where it's kept) |
+| --- | --- |
+
+## Left out by default
+
+- Private messages
+- Contact lists
+- Other people's details
+
+End of templates/06-sensitivity-register.md: 18 lines.
+----- END OF FILE: templates/06-sensitivity-register.md -----
+
+----- FILE: templates/06v-opted-in-values.md -----
+# 06v Opted-in values
+
+Purpose: values the user chose, item by item, to keep in the pack. Created only when the first value is opted in.
+
+Never anything on the always-pointer list (10.2). A separate file, not a separate permission: any agent with access to the pack folder can open it, unless the user declined that at a handover and it was moved out (2.5). Opened just in time, never during a handover read, and never repeated in chats, logs or summaries.
+
+## Value
+
+- Kind:
+- Value:
+- Opted in on (date):
+
+End of templates/06v-opted-in-values.md: 13 lines.
+----- END OF FILE: templates/06v-opted-in-values.md -----
+
+----- FILE: templates/07-ledger.md -----
+# 07 Ledger
+
+Purpose: who owns and maintains what, handovers, requests, open items and backups.
+
+## Maintainer
+
+- Platform:
+- Account (short description):
+
+## Ownership
+
+| Area, file or subsection | Owner (agent) | Run by (the owner, or a teammate it coordinates) |
+| --- | --- | --- |
+
+## Handover entries
+
+- Code check value (salt and SHA-256 hash; the code itself is never stored; an expired code is never valid):
+- Expiry (date and time in UTC):
+- Intended destination (platform and short account description):
+- Destination confirmed by the user in 3.1 (yes / not yet; recorded by the new agent; your current agent asks you again at closing):
+- Status:
+- Pauses, per routine (confirmed pause time, last run and identifier where available; no links with tokens, no session IDs):
+- "Go" expiry (date and time in UTC):
+- Evidence summary (results only; no links with tokens, no session IDs):
+
+## Requests and open items
+
+One line per item. Agents read this index, then only the items that are open for them.
+
+| ID | For (agent) | What | Status | Acknowledged |
+| --- | --- | --- | --- | --- |
+
+## Backups
+
+| Date | Where (provider and folder only; no links with tokens, no session IDs) | What it holds |
+| --- | --- | --- |
+
+## Last-read changelog entry per agent
+
+| Agent | Last-read entry ID |
+| --- | --- |
+
+## Agent subsections
+
+Each agent writes only its own subsection here, in this format.
+
+### Agent: platform and short account description
+
+- Ownership (pending / active), by area:
+- Evidence summary (results only; no links with tokens, no session IDs):
+- Job identifiers (only where the platform gives them, kept minimal; no links with tokens, no session IDs):
+- Open items for this agent (IDs):
+
+End of templates/07-ledger.md: 54 lines.
+----- END OF FILE: templates/07-ledger.md -----
+
+----- FILE: templates/08-changelog.md -----
+# 08 Changelog
+
+Purpose: the history of the pack, one entry per change. History only.
+
+| Entry ID | Date | Agent | What changed |
+| --- | --- | --- | --- |
+
+End of templates/08-changelog.md: 8 lines.
+----- END OF FILE: templates/08-changelog.md -----
+
+----- FILE: templates/translation-file.md -----
+# Translation file
+
+Purpose: how one agent applies this pack on its own platform. One per agent, edited only by that agent.
+
+It isn't private: everyone who can read the pack can read it, so identifiers are kept to a minimum.
+
+## About this agent
+
+- Platform:
+- Account (short description):
+- Actual access to the pack, and the user's choice (1.7):
+
+## How this agent works
+
+- Memory model:
+- Routine engine:
+- Delivery:
+- Card hashes (where this agent keeps its manifest, a place only it can write, never here; 10.3):
+- Persona mapping and where it keeps state:
+- Known losses:
+- Teammates it coordinates on this platform (per teammate: inventory, pause, resume and revoke, each by the coordinator, by user checklist, or unavailable, see 8.6; or none):
+- Ping channel and recorded sender (or none; no links with tokens):
+
+## Connectors, website logins and sessions it created
+
+Provider and where to revoke only; no links with tokens, no session IDs.
+
+| Service or site | Account (short description) | Created on | Where to revoke |
+| --- | --- | --- | --- |
+
+## Capabilities
+
+| Capability | Evidence (observed / platform-reported / untested) | Last verified |
+| --- | --- | --- |
+| Writing to storage | | |
+| Scheduling routines | | |
+| Delivering proactively | | |
+| Hashing (SHA-256 test, 1.2) | | |
+| Private place for the manifest (read back word for word, 10.3) | | |
+
+End of templates/translation-file.md: 41 lines.
+----- END OF FILE: templates/translation-file.md -----
+===== END OF PART 7 OF 7 =====
