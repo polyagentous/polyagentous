@@ -2,3 +2,4 @@
 
 Purpose: every released commit of the skill, oldest first. Agents check the commit they loaded against this list, read from main. Added by `python3 tools/copy_and_paste.py --pin`.
 
+- 8581546c6c85b55427d1181a9eab66b99e86c519
