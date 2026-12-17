@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 2 OF 7
-Skill date: 16 December 2026. Lines between the markers: 60.
+Skill date: 17 December 2026. Lines between the markers: 60.
 Checksum: 0267031781759bf4eb69e39cba42ba3b5e6a77a708886941b5cb539bb525ef28 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 2 OF 7 =====
 **Snapshot route (no tools or read-only).** Goal wording is "a snapshot of your context". No storage, access, write-order, security or upkeep steps. The agent loads the sensitive-information rules (10.2) first and asks about the privacy and training settings as in 2.1, then drafts, asks the timezone rule and the sensitive check (2.2), then gives one combined text export with clear separators, in numbered chunks if long. Highly sensitive values are never included, only pointers. It checks what the user saved by chunk count, first and last lines and line count, never by having everything pasted back. It warns that chat history keeps what's shown, asks the user to delete temporary downloads, and ends with the no-tools final line. The same gate applies to a new agent at the start of Part 3.

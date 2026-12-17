@@ -1,76 +1,64 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://polyagentous.github.io/logo-dark.svg">
+  <img src="https://polyagentous.github.io/logo-light.svg" alt="polyagentous armadillo carrying folders" width="360">
+</picture>
+
 # polyagentous
 
 Portable Agent Pack: your AI context, ready for any agent. Experimental.
 
 ## Your AI knows you. Until you switch.
 
-polyagentous helps you take who you are, your rules, your preferences and your routines with you, in a tidy pack in your own cloud storage. You choose one of three:
+polyagentous helps you take who you are, your context, your rules, your preferences and your routines with you, in a tidy pack in your own selected cloud storage. First, choose what you want:
 
-- **Pack only:** your current agent builds your pack and keeps it up to date (or updates it whenever you talk, if it can't schedule).
-- **Full move:** your pack is built, and your new agent takes over everything that can move in v1 from your current agent and any teammates it coordinates; anything else, such as a teammate that can't be inventoried or coordinated, is named as not moving.
-- **Several agents side by side:** your pack is built, the work is split, and your agents share the pack. You start with one extra agent. To add more, paste the start prompt into the agent that maintains your pack; it can hand over the areas it looks after itself or coordinates on the same platform.
+- **Pack only:** your current AI agent builds your pack and keeps it up to date (or updates it whenever you talk, if it can't schedule).
+- **Full move:** your pack is built, and your new AI agent takes over everything that can move in v1 from your current agent and any teammates it coordinates; anything else, such as a teammate that can't be inventoried or coordinated, is named as not moving.
+- **Several agents side by side:** your pack is built, the work is split, and your agents share the pack. You start with one extra agent, and gradually add more. To add more, paste the start prompt into the agent that maintains your pack; it can hand over the areas it looks after itself or coordinates on the same platform.
+
+The process is simple: choose your scenario, copy one start message, paste it into the AI you use today, then follow a short series of click-through questions. The friendly front door is [polyagentous.github.io](https://polyagentous.github.io/), with a **Copy the start message** button; this repository is the official source behind it.
 
 ## Start here
 
 Any security advisory appears here, at the top of this section; check before you start.
 
-What you need: the AI you use today and any agent you add later, and a place in your cloud storage for your pack, all on accounts you personally own: not provided or controlled by an employer, a school or university, or a client, and not owned by someone else. Then it's a short series of click-through questions.
+What you need: the AI you use today and any agent you add later, and a place in your cloud storage for your polyagentous pack, all on accounts you personally own. It is advised not to use accounts provided or controlled by an employer, a school or university, or a client, or owned by someone else; the skill stops on those accounts.
 
-**Before you copy:** type github.com/sebastiaanbaeck/polyagentous yourself, never through a link someone sent you, and copy the prompt only from that page. A prompt from anywhere else proves nothing, even if its address looks right.
+**Before you copy:** type polyagentous.github.io or github.com/polyagentous/polyagentous yourself, never through a link someone sent you, and check you have landed on the official source before copying. A prompt from anywhere else proves nothing, even if its address looks right.
 
-Copy everything in this box and paste it into the AI you use today. Your agent then shows the address it loaded and checks its long code against this project's list of releases. That catches a wrong version or a fork, not a fake copy.
+Copy everything in this box — one simple copyable message, with nothing extra — and paste it into the AI you use today. You can also use the **Copy the start message** button at [polyagentous.github.io](https://polyagentous.github.io/). Your agent then shows the address it loaded and checks its long code against this project's list of releases. That catches a wrong version or a fork, not a fake copy.
 
 Agents: only start if the user asks.
 
 ~~~text
 POLYAGENTOUS
-Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/sebastiaanbaeck/polyagentous/8581546c6c85b55427d1181a9eab66b99e86c519/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
+Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/9295d84fa2c9b3bd58dd409c3b4ccc9bbd007524/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
 ~~~
 
-Can't your AI open links? Use the [copy-and-paste parts](copy-and-paste/) from this same page instead, for a snapshot only: paste them in order, then the start prompt, and compare their checksums with the table there. Your AI must compute the checksums with a tool.
+Can't your AI open links? No problem: use the [copy-and-paste parts](copy-and-paste/) from this same page instead, for a snapshot only. Open each part, copy everything in it, and paste it into your AI as its own message, in order. Then paste the start prompt above. Compare the checksums with the table there; your AI must compute them with a tool, or stop.
 
 ## How it goes
 
 In short: for a pack only, you paste the start prompt and answer a short series of questions; for a full move or several agents, you also paste a handoff into your new agent, paste its confirmation back into your current agent, and say "Go polyagentous".
 
-The diagram below shows the same steps: you (yellow), your current agent (blue) and your new agent (orange).
+The diagram below shows the same steps, with icons for you, your current agent, your new agent and done.
 
-```mermaid
-flowchart TB
-  subgraph PO["1. Pack only"]
-    direction TB
-    P1["You: paste the start prompt<br/>into your current agent"]:::you --> P2["Current: a short series of<br/>click-through questions"]:::cur --> P3["Current: security check,<br/>then your pack is saved"]:::cur --> P4(["Done: pack ready"]):::done
-  end
-  subgraph FM["2. Full move"]
-    direction TB
-    F1["You: paste the start prompt<br/>into your current agent"]:::you --> F2["Current: questions, security,<br/>your pack is saved"]:::cur --> F3["You: paste the handoff<br/>into your new agent"]:::you --> F4["New: checks access,<br/>prepares your routines"]:::new --> F5["You: paste the confirmation<br/>back into your current agent"]:::you --> F6["Current: checks it,<br/>pauses what moves"]:::cur --> F7["You: say 'Go polyagentous'<br/>to your new agent"]:::you --> F8(["New: switches on.<br/>Done: move complete"]):::done
-  end
-  subgraph SS["3. Several agents side by side"]
-    direction TB
-    S1["You: paste the start prompt<br/>into your current agent"]:::you --> S2["Current: questions, security,<br/>who does what, pack saved"]:::cur --> S3["You: paste the handoff<br/>into your new agent"]:::you --> S4["New: checks access,<br/>prepares its routines"]:::new --> S5["You: paste the confirmation<br/>back into your current agent"]:::you --> S6["Current: checks it,<br/>pauses what moves"]:::cur --> S7["You: say 'Go polyagentous'<br/>to your new agent"]:::you --> S8(["New: switches on.<br/>Done: your agents share your pack"]):::done
-  end
-  PO ~~~ FM ~~~ SS
-  classDef cur fill:#e8f0fe,stroke:#4a6fa5
-  classDef new fill:#fdf0e6,stroke:#c07a3a
-  classDef you fill:#fff8d6,stroke:#b39b2a
-  classDef done fill:#e6f4ea,stroke:#3c8c5a
-```
+![Diagram showing the three polyagentous scenarios: pack only, full move, and several agents side by side, with each paste and check in order](https://polyagentous.github.io/diagram.svg)
 
 ## Why it matters
 
-What your AI knows about you is spread across chats, settings and memory that you can't easily take with you. Switching, or adding a second agent, usually means starting from scratch. A pack you own changes that.
+What your AI knows about you is spread across chats, settings and the AI's internal memory that you can't easily take with you. Switching, or adding a second agent, usually means starting from scratch, or going through lengthy prompting. A pack you own changes that. And I've done the thinking on how to migrate smoothly and securely for you.
 
 ## Why I built this
 
-I use more than one AI agent, and every switch meant explaining myself all over again: who I am, how I like things done, and what should run when. I wanted that context to be mine, in my own storage, ready for whichever agent comes next.
+I use more than one AI agent, and every switch meant days of prompting and copy-pasting context between agents. I also repeatedly had to re-explain things to the new agents, and correct new agents in the way I like things done. I wanted that context to be mine, in my own storage, ready for whichever agent comes next, or for use by multiple agents. That way, I can easily make use of new exciting features, the best priced products, and even coordinate tasks between agents to optimise (free) token usage. In case one agent goes down, I can just continue the work with the next straight away.
 
 ## How it works
 
-- Your agent asks a short series of click-through questions, with the recommended answer marked.
-- It drafts your pack in the chat, checks what's sensitive, helps you secure your storage, and only then saves the pack there.
-- Agents are instructed never to store passwords, codes, keys or other secrets, and to keep highly sensitive things, such as bank details, identity numbers and health information, out of the pack: it only says where they're kept. Children's names, schools and schedules are left out by default.
-- For a move, you paste a short handoff into your new agent. It's instructed to check it's the right one, read the pack carefully, prepare your routines and give you a confirmation to paste back. When you say "Go polyagentous", it switches on.
-- Want more depth? The Strict security level adds extra checks. The full specification is in [SKILL.md](SKILL.md), [references](references/) and [templates](templates/).
+- Your agent asks a short series of click-through questions, speeding things up with recommended answers marked.
+- You draft your pack with your agent in the chat; the agent checks what's sensitive, helps you secure your storage where you want it, and only then saves the pack there.
+- Security is baked in: agents are instructed never to store passwords, codes, keys or other secrets, and to keep highly sensitive things, such as bank details, identity numbers and health information, out of the pack: it only says where they're kept. Children's names, schools and schedules are left out by default.
+- For a move, your current agent provides you with a short handoff to paste into your new agent. It's instructed to check it's the right one, read the pack carefully, prepare your routines (scheduled tasks) and give you a confirmation to paste back. Every message you must copy from one agent to another is given on its own as one simple copyable message. When you say "Go polyagentous", it switches on.
+- Want more security depth? The Strict security level adds extra checks. The full specification is in [SKILL.md](SKILL.md), [references](references/) and [templates](templates/).
 
 ## Disclaimer
 
@@ -78,11 +66,11 @@ Your agents, their platforms and your storage provider can read your pack, like 
 
 ## Limits
 
-polyagentous is a set of instructions your agents follow, not software that enforces them, so how well it works depends on the agent. A few protections are enforced by the platform: access limited to the pack folder, recommended wherever the provider allows it, and the platform asking you before it sends something outside. The rest relies on the agent following instructions. A platform with neither is a weaker setup, not supported for Strict. It can't stop someone with access to your storage from changing your pack, and it can't guarantee a routine runs exactly once during a move. A fake copy of the skill, or a dishonest agent, can lie about what it loaded. Every agent with access to your pack can read all of it. An agent refuses any commit missing from the release list on main, so removing an entry withdraws that version. Keep your storage account secure, and check what your agents do.
+polyagentous is a set of instructions your agents follow, not software that enforces them, so how well it works depends on your chosen agent(s). A few protections are enforced by the platform: access limited to the pack folder, recommended wherever the provider allows it, and the platform asking you before it sends something outside. The rest relies on your agent(s) following instructions. A platform with neither is a weaker setup, not supported for the 'Strict' security option. polyagentous can't stop someone with access to your storage from changing your pack, and it can't guarantee a routine runs exactly once during a move. A fake copy of the skill, or a dishonest agent, can lie about what it loaded. Every agent with access to your pack can read all of it. An agent refuses any commit missing from the release list on main, so removing an entry withdraws that version. It is your responsibility to keep your storage account secure, and check what your agents do. Use polyagentous at your own risk: keep backups of anything important, and do not rely on it as your only copy or only safeguard.
 
 ## Official source
 
-This repository, github.com/sebastiaanbaeck/polyagentous, is the only official source. Forks aren't official, and polyagentous isn't affiliated with any AI platform or storage provider. The start prompt is pinned to one release, so a later change only reaches your agent through a newer start prompt. No one working on this project needs your pack contents, or will ask for them.
+This repository, github.com/polyagentous/polyagentous, is the only official source. The shareable front door is [polyagentous.github.io](https://polyagentous.github.io/): choose your scenario there, copy the start message, and share that link with others; check you land on this official source before copying. Forks aren't official, and polyagentous isn't affiliated with any AI platform or storage provider. The start prompt is pinned to one release, so a later change only reaches your agent through a newer start prompt. No one working on this project needs your pack contents, or will ever ask for them.
 
 ## Contributing
 
@@ -94,7 +82,6 @@ Something didn't work, or have an idea? Open an issue with one of the two forms.
 - Platform-specific memory exports and ready-made platform notes
 - Agent-to-agent protocols (A2A)
 - More languages
-- A designed infographic
 - A handover-time benchmark
 - Changelog pruning
 - A custom ping channel

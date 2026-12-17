@@ -14,4 +14,6 @@ Pack maintainer: [moves to me / stays with you]
 Ownership: pending until you say "Go polyagentous" to your new agent
 ~~~
 
-End of references/fixed-wordings/paste-3-confirmation.md: 17 lines.
+Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
+
+End of references/fixed-wordings/paste-3-confirmation.md: 19 lines.

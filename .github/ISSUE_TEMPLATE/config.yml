@@ -2,5 +2,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a vulnerability privately
-    url: https://github.com/sebastiaanbaeck/polyagentous/security/advisories/new
+    url: https://github.com/polyagentous/polyagentous/security/advisories/new
     about: For security problems. Please don't open a public issue.
