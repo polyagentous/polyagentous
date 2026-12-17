@@ -17,9 +17,11 @@ RELEASES = "RELEASES.md"
 RELEASES_URL = RAW + "main/" + RELEASES
 COMPARE = "https://api.github.com/repos/polyagentous/polyagentous/compare/main..."
 REPO = "https://github.com/polyagentous/polyagentous"
-EXACT = {REPO, RAW.rstrip("/"), "https://github.com", "https://creativecommons.org", "https://polyagentous.github.io", "https://polyagentous.github.io/"}
+LANDING = "https://polyagentous.github.io"
+EXACT = {REPO, RAW.rstrip("/"), "https://github.com", "https://creativecommons.org", LANDING, LANDING + "/",
+         LANDING + "/logo-light.svg", LANDING + "/logo-dark.svg", LANDING + "/diagram.svg"}
 ALLOWED = (RAW, REPO + "/", COMPARE.rstrip("."), "https://creativecommons.org/", "http://creativecommons.org/", "https://wiki.creativecommons.org/",
-           "https://opensource.org/", "https://docs.github.com/", "https://polyagentous.github.io/")
+           "https://opensource.org/", "https://docs.github.com/")
 END_LINE = re.compile(r"^End of (\S+): (\d+) lines\.$")
 CHECKSUM_RULE = ("SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, "
                  "joined with line feeds, no final line feed, blank lines at the start and end ignored, "
@@ -223,7 +225,7 @@ def check_pin():
             continue
         if branch.search(text.replace(RELEASES_URL, "")):
             sys.exit("%s links to a branch instead of a pinned commit." % name)
-        bare = re.findall(r"(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|org|net|io|ai|dev|app|co|me|ly|gl|gg|to|xyz|info|link|page|site)\b[^\s)\"'>`]*)", text, re.I)
+        bare = re.findall(r"(?<![\w@./-])((?:[a-z0-9-]+\.)+(?:com|org|net|io|ai|dev|app|co|me|ly|gl|gg|to|xyz|info|link|page|site)\b[^\s)\]\"'>`]*)", text, re.I)
         for url in re.findall(r"https?://[^\s)\"'>`]+", text) + ["https://" + b for b in bare]:
             url = url.rstrip(".,;:")
             if url not in EXACT and not url.startswith(ALLOWED):
