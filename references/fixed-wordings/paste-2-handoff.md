@@ -2,7 +2,7 @@
 
 Purpose: the handoff and the handover code, word for word.
 
-The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/sebastiaanbaeck/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in Paste 2, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
+The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in Paste 2, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
 
 From your current agent, pasted into a new chat in your new agent. The same for every multi-agent case; it names no agents.
 ~~~
@@ -16,4 +16,6 @@ Load the polyagentous skill from [pinned address] and follow the steps for takin
 
 **Never screenshot or share Paste 2:** it holds your pack location and a live code.
 
-End of references/fixed-wordings/paste-2-handoff.md: 19 lines.
+Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
+
+End of references/fixed-wordings/paste-2-handoff.md: 21 lines.

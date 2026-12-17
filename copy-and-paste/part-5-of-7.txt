@@ -1,8 +1,14 @@
 POLYAGENTOUS SKILL, PART 5 OF 7
-Skill date: 16 December 2026. Lines between the markers: 92.
-Checksum: 28d2408974710fc6224e5dc0e43eea403dbf0a2e36ad510f8a169ded63c44df6 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 17 December 2026. Lines between the markers: 86.
+Checksum: fad0a29fd44f0a19e2ccf0090a1ea15016bdafc7b1c895debe110145f9337067 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 5 OF 7 =====
-End of references/fixed-wordings/final-lines.md: 11 lines.
+- **Full move:** "Your move is complete, and your new agent now looks after your pack at [pack location]. Whenever you want to work with another agent, just paste the start prompt here."
+- **Side by side:** "Your agents are now working side by side, sharing your pack at [pack location]. Whenever you want to change who does what, or add another agent, just paste the start prompt into the agent that maintains your pack."
+- **No tools (snapshot only):** "Your pack is ready as a snapshot. Save it in your own storage; I can't keep it up to date from here. Whenever you want to work with another agent, just paste the start prompt again."
+
+Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
+
+End of references/fixed-wordings/final-lines.md: 13 lines.
 ----- END OF FILE: references/fixed-wordings/final-lines.md -----
 
 ----- FILE: references/pack/8-the-pack.md -----
@@ -82,16 +88,4 @@ Purpose: the security levels and what each one adds.
 Every level: the actual-access check, the privacy and training settings, pointers by default with item-by-item opt-in after one risk line, a stated check frequency and a usage note.
 - **Basic:** two-factor login or a passkey (pushed hard, with a reminder), a strong unique password (the user confirms; the agent can't check), the pack in one folder, and no secrets in it.
 - **Strong (pre-selected):** Basic, plus offline recovery codes, a connected-apps review, sign-in alerts, and folder-only access where possible.
-- **Strict:** Strong, plus a hardware key paired with tested recovery codes, a periodic access-review reminder, a firmer pointer recommendation, and the full checks (10.4). Folder-only access is recommended wherever the provider allows it. A platform that can neither limit access to the pack folder nor ask before sending something outside is a weaker setup, not supported for Strict. A dedicated account is optional hardening at any level.
-
-End of references/safety/10-1-security-levels.md: 10 lines.
------ END OF FILE: references/safety/10-1-security-levels.md -----
-
------ FILE: references/safety/10-2-sensitive-information.md -----
-# 10.2 Sensitive information
-
-Purpose: how highly sensitive information is handled.
-
-- One label: "highly sensitive". Anything uncertain gets it.
-- Private messages, contact lists and other people's details are left out by default.
 ===== END OF PART 5 OF 7 =====

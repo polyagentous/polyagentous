@@ -11,15 +11,15 @@ import hashlib, pathlib, re, subprocess, sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "copy-and-paste"
 MAX_CHARS = 12000
-RAW = "https://raw.githubusercontent.com/sebastiaanbaeck/polyagentous/"
+RAW = "https://raw.githubusercontent.com/polyagentous/polyagentous/"
 PASTE_1 = "references/fixed-wordings/paste-1-start-prompt.md"
 RELEASES = "RELEASES.md"
 RELEASES_URL = RAW + "main/" + RELEASES
-COMPARE = "https://api.github.com/repos/sebastiaanbaeck/polyagentous/compare/main..."
-REPO = "https://github.com/sebastiaanbaeck/polyagentous"
-EXACT = {REPO, RAW.rstrip("/"), "https://github.com", "https://creativecommons.org"}
+COMPARE = "https://api.github.com/repos/polyagentous/polyagentous/compare/main..."
+REPO = "https://github.com/polyagentous/polyagentous"
+EXACT = {REPO, RAW.rstrip("/"), "https://github.com", "https://creativecommons.org", "https://polyagentous.github.io", "https://polyagentous.github.io/"}
 ALLOWED = (RAW, REPO + "/", COMPARE.rstrip("."), "https://creativecommons.org/", "http://creativecommons.org/", "https://wiki.creativecommons.org/",
-           "https://opensource.org/", "https://docs.github.com/")
+           "https://opensource.org/", "https://docs.github.com/", "https://polyagentous.github.io/")
 END_LINE = re.compile(r"^End of (\S+): (\d+) lines\.$")
 CHECKSUM_RULE = ("SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, "
                  "joined with line feeds, no final line feed, blank lines at the start and end ignored, "
@@ -127,10 +127,10 @@ def build():
     files["README.md"] = (
         "# Copy-and-paste parts\n\n"
         "Purpose: the whole skill in numbered parts, for an AI that can't open links.\n\n"
-        "Only take these parts from the official repository, github.com/sebastiaanbaeck/polyagentous, opened yourself, never through a link someone sent you. "
+        "Only take these parts from the official repository, github.com/polyagentous/polyagentous, opened yourself, never through a link someone sent you. You can also start from the friendly front door, polyagentous.github.io, which links to that official source. "
         "A fake copy can compute its own checksums, so a matching checksum proves the paste is complete, not that it's official.\n\n"
         "How to use them:\n\n"
-        "1. Open each part below, copy everything in it, and paste it into your AI, in order.\n"
+        "1. Open each part below, copy everything in it, and paste it into your AI, in order, each part as its own message.\n"
         "2. Then paste the start prompt from the [main page](../README.md).\n\n"
         "Each part says its number, the skill date, how many lines it holds and its own checksum, and ends with an end marker. "
         "Your AI checks these before it starts and computes each checksum with a tool, or stops. This route makes a snapshot only.\n\n"

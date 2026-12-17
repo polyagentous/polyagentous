@@ -14,4 +14,4 @@ Anything that could expose someone's pack, let a fake or altered copy of the ski
 
 ## Official source
 
-This repository, github.com/sebastiaanbaeck/polyagentous, is the only official source. The start prompt is pinned to one release commit, so a later change only reaches an agent through a newer start prompt.
+This repository, github.com/polyagentous/polyagentous, is the only official source. The start prompt is pinned to one release commit, so a later change only reaches an agent through a newer start prompt.

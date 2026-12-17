@@ -1,7 +1,27 @@
 POLYAGENTOUS SKILL, PART 7 OF 7
-Skill date: 16 December 2026. Lines between the markers: 267.
-Checksum: 1913eb3f3aedd0b607887dcc36a4b7fcba410859cc2f2bf2139de9bdb6472588 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 17 December 2026. Lines between the markers: 287.
+Checksum: 342e545b981611b6095bfa329b48f9f44323ead74c757ceb82d3e8c555eae9cd (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 7 OF 7 =====
+| 04 Shared state (only if needed) | Small logs that more than one agent needs. |
+| 05 Connectors, website logins & accounts | Which services and websites each agent uses, with what access. Never passwords. |
+| 06 Sensitivity register | Highly sensitive items by kind, and where they're kept. Read first. |
+| 06v Opted-in values (only if needed) | Only the values you chose to keep in the pack. |
+| 07 Ledger | Who maintains and owns what, handovers, requests, open items and backups. |
+| 08 Changelog | The history of the pack, one entry per change. |
+| Translation files (one per agent) | How each agent applies the pack on its own platform. |
+
+## Progress checkpoint
+
+Chapter and step only, never content. Cleared when a journey ends.
+
+- Chapter:
+- Step:
+- Pending paste:
+- Date:
+
+End of templates/00-index.md: 31 lines.
+----- END OF FILE: templates/00-index.md -----
+
 ----- FILE: templates/01-profile-rules-preferences.md -----
 # 01 Profile, rules & preferences
 
