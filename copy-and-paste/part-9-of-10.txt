@@ -1,11 +1,51 @@
 POLYAGENTOUS SKILL, PART 9 OF 10
-Skill date: 18 December 2026. Lines between the markers: 312.
-Checksum: ec3d7e948236e9ffb6ee2aafdea05e9b91c434026430bd8a89670f574e3237ce (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 18 December 2026. Lines between the markers: 207.
+Checksum: 8dbd6ad2ea0900c6cd455add8f7cab27ec84d8add64465e14aa1b731ebe6fc09 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 9 OF 10 =====
+**Open items (never stop the check):** a stale progress checkpoint; "destination confirmed: not yet" or a handoff still waiting to be pasted on arrival; paused routines before Go; an incomplete teammate roster; representative rather than exhaustive routine cards; missing proactive-delivery evidence; pending clean-up; a routine status marked "unclear, review later".
+1. Core files present. A stale checkpoint is an open item, and the agent that issued or replaced a handover code updates the checkpoint and changelog in the same step (2.5).
+2. Every active routine has a complete card, and every standing approval on it was confirmed by the user in this chat for that routine (one from another platform counts only once confirmed here).
+3. No secrets (non-negotiable 2); truly sensitive items follow the user's recorded choice (names only with no values, stored values, or item by item); exclusions respected.
+4. Security steps done or reminder set; actual access recorded.
+5. Ledger and changelog up to date, one canonical home per item.
+6. Before a handover only: pause plan ready, usage note made (what the chosen security level asks of the user day to day, in one line), check frequency stated, and the handover entry recorded (the code's check value, expiry, intended destination), plus a light restore test on one routine.
+7. With teammates only (8.6): roster and inventory confirmed, every moved routine and area has its "run by" (03 index, 07), teammate-held access in 05 with a revocation route or an accepted open item under 8.6, outward-sending routines flagged, and a way to pause and resume each one ready (the evidence is checked at 4.2).
+**Strict adds:** a freeze window around travel with a backup owner, sign-ins tested for writing, a restore test per risk type, and a paper rehearsal of handing back.
+
+End of references/safety/10-4-checklist.md: 17 lines.
+----- END OF FILE: references/safety/10-4-checklist.md -----
+
+----- FILE: references/safety/10-5-revocation.md -----
+# 10.5 Revocation checklist (every move, return, rollback and stop)
+
+Purpose: what to revoke or delete at every move, return, rollback and stop.
+
+In this order:
+1. **List:** itemise what to revoke, with where to revoke each at the provider, and give the list to the user once, as one copyable message, preceded by one line saying what this does and whether the user needs to do anything with it: sharing (including agents that left earlier); connectors, website logins, sessions and keys, including the access teammates hold (05, 8.6); and every file the leaving agent created in the pack, with who owns each. Before promising any revocation, check the connection can actually do it (for example removing sharing); if it can't, give the user clear steps and a link, check afterwards, and record that capability in the translation file. Files owned by the leaving agent's account must be deleted or transferred by that account's owner, with the link given: removing folder sharing doesn't remove access to files the other account owns, and only after that is access fully removed. Where only the user can verify a revocation, say so and record it as "confirmed by the user, not checked".
+2. **Delete or hand over while access lasts:** only the leaving agent's own artefacts, each item confirmed at the time, after an offer to export first, or say plainly why one can't go: memory blocks pasted into settings; its exports and temporary downloads; the memory entries it names and its teammates' paused originals (full reset only). Never empty a bin, and never delete the pack's version history, ledger or changelog.
+3. **Revoke** everything on the list (sign out of websites, or revoke the session).
+4. **Last:** its translation file, once the user confirms revocation is done or has copied the list.
+
+**Reset options (4.4):**
+- **Keep everything** (dormant backup): nothing is revoked; only exports and temporary downloads are deleted. Every original stays paused, exclusive-use services stay signed out, and nothing restarts without you.
+- **Cut access only:** everything above, except deleting memory entries and the paused originals.
+- **Full reset:** everything above, named memory entries and paused originals included.
+
+On rollback, stop or change of goal, you first get the revocation list to copy or export, from whichever agent you told or from your new agent; then sharing and the code are revoked straight away, and the translation file goes last (4.3).
+
+End of references/safety/10-5-revocation.md: 18 lines.
+----- END OF FILE: references/safety/10-5-revocation.md -----
+
+----- FILE: references/safety/10-6-tests.md -----
+# 10.6 Connector, website login and routine tests
+
+Purpose: how connectors, website logins and routines are tested.
+
+- **Reading connectors:** read or list one item. **Writing connectors:** create and delete one test item in a test place with no other recipients, or a dry run. **Messaging and email:** a draft only, never sent. **Payments:** never tested. **Website logins:** open one page while signed in; nothing is posted or sent. Single-login sites are tested only once signed in at "Go".
 - **Routines:** every routine type is dry-run, except a reminder only to the user. A dry run is simulation-only and labelled as such: no schedule creation, no status changes, no external messages, no writes, and no reads outside the scope the user explicitly permitted (including logs outside the pack); it shows the generated output and lists the side effects it skipped. Whether it may use live source data or only pack data is stated before it runs.
 - No test may notify anyone else or displace a live single-login session. Each result says which of access, content, scheduling or delivery it proves.
 
-- **Acceptance checks after a takeover,** before or just after Go, in chat only: pack knowledge (the new agent answers from the pack, not old memory); who is in charge (maintainer, routine owner and open items named correctly); one routine card read back accurately; sensitive topics answered with pointers or the user's chosen handling, never values; and one routine dry run compared with how that routine used to look and feel (content, tone, structure, length), with any noticeable difference recorded as an open item.
+- **Acceptance checks after a takeover,** before or just after Go, in chat only: pack knowledge (the new agent answers from the pack, not old memory); who is in charge (maintainer, routine owner and open items named correctly); one routine card read back accurately; sensitive topics answered as names only, or the user's chosen handling restated plainly, never values; and one routine dry run compared with how that routine used to look and feel (content, tone, structure, length), with any noticeable difference recorded as an open item.
 
 End of references/safety/10-6-tests.md: 11 lines.
 ----- END OF FILE: references/safety/10-6-tests.md -----
@@ -150,6 +190,7 @@ Accounts are named by their real names or handles so agents don't confuse them; 
 
 - **Service or site:**
 - **Account (real name or handle):**
+- **Owner agent (exactly one; side by side, from the agreed allocation in 4.3):**
 - **Used by (agent, or the teammate that holds it):**
 - **Actual access (and the user's choice, 1.7):**
 - **Single-login (yes / no / not known):**
@@ -161,157 +202,11 @@ Accounts are named by their real names or handles so agents don't confuse them; 
 - **Where it was pasted (the settings field only):**
 - **User confirmed it saved in full (yes / no):**
 
-End of templates/05-connectors-logins-accounts.md: 22 lines.
+End of templates/05-connectors-logins-accounts.md: 23 lines.
 ----- END OF FILE: templates/05-connectors-logins-accounts.md -----
 
 ----- FILE: templates/06-sensitivity-register.md -----
 # 06 Sensitivity register
 
 Purpose: the user's sensitivity choice, truly sensitive items by kind and how each is handled, and what's left out by default. Agents read this first.
-
-No values here, ever. Values the user chose to store live in 06v. Secrets never go in the pack. Ordinary working details travel normally and aren't listed here.
-
-- **User's choice for truly sensitive data (pointers only / catch-all values in 06v / item by item):**
-- **Chosen on (date):**
-
-## Truly sensitive items
-
-| Kind | Handling (pointer: where it's kept / value in 06v / ask in chat, only if the user kept it out) |
-| --- | --- |
-
-## Left out by default
-
-- Private messages
-- Contact lists
-- Other people's details
-
-End of templates/06-sensitivity-register.md: 21 lines.
------ END OF FILE: templates/06-sensitivity-register.md -----
-
------ FILE: templates/06v-opted-in-values.md -----
-# 06v Opted-in values
-
-Purpose: values the user chose to keep in the pack, by catch-all or item by item. Created only when the first value is stored.
-
-Never secrets (10.2). A separate file, not a separate permission: any agent with access to the pack folder can open it, unless the user declined that at a handover and it was moved out (2.5). Opened just in time, never during a handover read, and never repeated in chats, logs or summaries.
-
-## Value
-
-- **Kind:**
-- **Value:**
-- **Opted in on (date):**
-
-End of templates/06v-opted-in-values.md: 13 lines.
------ END OF FILE: templates/06v-opted-in-values.md -----
-
------ FILE: templates/07-ledger.md -----
-# 07 Ledger
-
-Purpose: who owns and maintains what, handovers, requests, open items and backups.
-
-## Handover entries
-
-- Code check value (salt and SHA-256 hash; the code itself is never stored; an expired code is never valid):
-- **Expiry (date and time in UTC):**
-- **Pack owner account (real name or handle):**
-- **Receiving storage account (real name or handle) and access (owner / editor / viewer):**
-- **Intended destination (platform, platform account, and storage account if different):**
-- Destination confirmed by the user in 3.1 (yes / not yet; recorded by the new agent; your current agent asks you again at closing):
-- **Status (issued / destination confirmed / pack checked / storage tested / confirmation sent / closing verified / Go pending / active / partial / context-only / rolled back):**
-- Pauses, per routine (confirmed pause time, last run and identifier where available; no links with tokens, no session IDs):
-- "Go" expiry (date and time in UTC):
-- **Evidence summary (results only; no links with tokens, no session IDs):**
-
-## Maintainer
-
-- **Platform:**
-- **Account (real name or handle):**
-
-## Ownership
-
-| Area, file or subsection | Owner (agent) | Run by (the owner, or a teammate it coordinates) |
-| --- | --- | --- |
-
-## Requests and open items
-
-One line per item. Agents read this index, then only the items that are open for them.
-
-| ID | For (agent) | What | Status | Acknowledged |
-| --- | --- | --- | --- | --- |
-
-## Backups
-
-| Date | Where (provider and folder only; no links with tokens, no session IDs) | What it holds |
-| --- | --- | --- |
-
-## Last-read changelog entry per agent
-
-| Agent | Last-read entry ID |
-| --- | --- |
-
-## Agent subsections
-
-Each agent writes only its own subsection here, in this format.
-
-### Agent: platform and account name
-
-- **Ownership (pending / active), by area:**
-- **Evidence summary (results only; no links with tokens, no session IDs):**
-- Job identifiers (only where the platform gives them, kept minimal; no links with tokens, no session IDs):
-- **Open items for this agent (IDs):**
-
-End of templates/07-ledger.md: 56 lines.
------ END OF FILE: templates/07-ledger.md -----
-
------ FILE: templates/08-changelog.md -----
-# 08 Changelog
-
-Purpose: the history of the pack, one entry per change. History only.
-
-| Entry ID | Date | Agent | What changed |
-| --- | --- | --- | --- |
-
-End of templates/08-changelog.md: 8 lines.
------ END OF FILE: templates/08-changelog.md -----
-
------ FILE: templates/translation-file.md -----
-# Translation file
-
-Purpose: how one agent applies this pack on its own platform. One per agent, edited only by that agent.
-
-It isn't private: everyone who can read the pack can read it, so identifiers are kept to a minimum.
-
-## About this agent
-
-- **Platform:**
-- **Account (real name or handle):**
-- **Actual access to the pack, and the user's choice (1.7):**
-
-## How this agent works
-
-- **Memory model:**
-- **Routine engine:**
-- **Delivery:**
-- Card hashes (where this agent keeps its manifest, a place only it can write, never here; 10.3):
-- **Persona mapping and where it keeps state:**
-- **Known losses:**
-- **Teammates it coordinates on this platform (per teammate:** inventory, pause, resume and revoke, each by the coordinator, by user checklist, or unavailable, see 8.6; or none):
-- **Ping channel and recorded sender (or none; no links with tokens):**
-
-## Connectors, website logins and sessions it created
-
-Provider and where to revoke only; no links with tokens, no session IDs.
-
-| Service or site | Account (real name or handle) | Created on | To remove this access later (reference only) |
-| --- | --- | --- | --- |
-
-## Capabilities
-
-| Capability | Evidence (observed / platform-reported / untested) | Last verified |
-| --- | --- | --- |
-| Writing to storage | | |
-| Scheduling routines | | |
-| Delivering proactively | | |
-| Hashing (SHA-256 test, 1.2) | | |
-| Private place for the manifest (read back word for word, 10.3) | | |
 ===== END OF PART 9 OF 10 =====

@@ -8,6 +8,7 @@ Accounts are named by their real names or handles so agents don't confuse them; 
 
 - **Service or site:**
 - **Account (real name or handle):**
+- **Owner agent (exactly one; side by side, from the agreed allocation in 4.3):**
 - **Used by (agent, or the teammate that holds it):**
 - **Actual access (and the user's choice, 1.7):**
 - **Single-login (yes / no / not known):**
@@ -19,4 +20,4 @@ Accounts are named by their real names or handles so agents don't confuse them; 
 - **Where it was pasted (the settings field only):**
 - **User confirmed it saved in full (yes / no):**
 
-End of templates/05-connectors-logins-accounts.md: 22 lines.
+End of templates/05-connectors-logins-accounts.md: 23 lines.

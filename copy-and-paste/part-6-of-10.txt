@@ -1,7 +1,44 @@
 POLYAGENTOUS SKILL, PART 6 OF 10
-Skill date: 18 December 2026. Lines between the markers: 114.
-Checksum: 0834a2bc50ae8638083c45aab080685fd016e5066640875923a8e93dbbbf165d (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 18 December 2026. Lines between the markers: 116.
+Checksum: c738ebbbdb873f443c617a69c10f0744e682936ebf132716131744105638997a (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 6 OF 10 =====
+**4.4 Full move only: the reset.** At closing, your current agent states the default, not as a question: "I'll ask about tidying up here 30 days after 'Go'." **OK** / Change (one click to pick another date). The date counts from the "active" date in the ledger, so a late "Go" moves it too. It says whether this reminder is automatic, and the reset date also goes in the ledger as an open item, so the new maintainer raises it if your current agent can't. When it comes, the agent asks only if "active" is recorded (otherwise it asks the rollback question above). It lists any routines that haven't run yet in the new agent, then asks, for itself and its teammates alike (held access from 05), through your current agent or your checklist: **Keep everything** / Cut access only / Full reset, as defined in 10.5, then confirms each item one by one.
+
+End of references/journey/part-4-closing-and-go.md: 41 lines.
+----- END OF FILE: references/journey/part-4-closing-and-go.md -----
+
+----- FILE: references/journey/afterwards.md -----
+# Afterwards
+
+Purpose: upkeep, resume, the fast lane, returns and third agents.
+
+**Bold** marks the recommended option.
+
+## Afterwards
+- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, then updates its own last-read entry ID in the ledger in the same step (its own appends count too, so it never re-reads or misses its own changes), the index lines at the top of 03 and 07, and the cards or entries that are due (9).
+- **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then values the user chose to store are added under their recorded choice, catch-all or item by item (2.3).
+- **Opt-ins:** stored values are listed by kind only, never their values, for keep-or-remove before the handoff message at every handover (2.5).
+
+## Resume, fast lane, returns and third agents
+- **Resume:** the checkpoint (chapter, step, pending paste, date) lives in 00 and is updated at chapter boundaries and paste moments. After an interruption, compaction or a new chat, the agent reloads SKILL.md, the current Part and the checkpoint, and an unfinished journey is offered first: **Resume where we stopped** / Start something new. On resume the agent says exactly what was saved and what must be redrafted. If it can't find the pack, it asks where it is: the checkpoint helps, but isn't the only way back.
+- **Journey end:** the checkpoint is cleared when the move is done (4.3) or the pack-only final line is given.
+- **Fast lane (finished pack):** it checks the ledger for a pending handover or open items first, then reuses the storage and security level, asks the goal, adds only what changed, runs the pack check and continues the route.
+- **Return:** a normal handover. The pack wins over old memory. The returning agent gives a short change summary from its last-read changelog entry and checks its connectors and translation file; its old routines are paused at the start of Part 3 (3.1).
+- **Third agent:** a normal new agent. In v1, only the pack maintainer starts a handover, and only for areas it looks after itself or coordinates through teammates on the same platform (8.6). Moving areas that an agent on another platform, or one it can't coordinate, looks after isn't part of v1 (see "Later" in the README).
+- **Pause:** keeps the checkpoint and changes nothing.
+
+End of references/journey/afterwards.md: 20 lines.
+----- END OF FILE: references/journey/afterwards.md -----
+
+----- FILE: references/fixed-wordings/paste-1-start-prompt.md -----
+# The start prompt
+
+Purpose: the start prompt, word for word.
+
+The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in the handoff message, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route). The landing page adds one line directly after POLYAGENTOUS, "Goal: [pack only / full move / several agents side by side]", carrying the scenario the user chose there; the agent takes it as their answer and confirms it in one line instead of asking the goal again (1.5).
+
+~~~
+POLYAGENTOUS
 Hi! I'd like to explore working with other agents. Load the polyagentous skill from [pinned address] and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
 ~~~
 
@@ -81,39 +118,4 @@ Purpose: the four final lines, word for word. The agents fill in the brackets.
 Chosen by capability and route, never by what the agent hopes it can do. Pack only and no tools are given at the end of Part 2; full move and side by side are given by your new agent at Go, only once the outcome is plain: full, context-only or partial, each naming what moved, what stayed and who is in charge now; until then it gives a pending line instead (4.3). A context-only or partial outcome the user agreed to at the capability gate is done, and is said so plainly, not as "almost done".
 - **Pack only (the agent can write to storage):** "Your pack is ready at [pack location], and [I'll keep it up to date / I'll update it whenever we talk]. Whenever you want to work with another agent, just paste the start prompt again." The first wording if the agent can schedule checks, the second if it can't.
 - **Full move:** "Your move is complete, and your new agent now looks after your polyagentous agent pack at [pack location]. Whenever you want to work with another agent, just paste the start prompt here."
-- **Context-only:** "Your polyagentous agent pack is taken over and ready at [pack location]. Your routines and pack upkeep stay with your current agent, as you agreed; nothing is running twice. Whenever you want to move the routines too, just paste the start prompt into the agent that maintains your pack."
-- **Partial:** "Your move is complete for [what moved]. [What stayed] stays with your current agent, as you agreed, and is recorded as an open item. Your polyagentous agent pack is at [pack location]."
-- **Side by side:** "Your agents are now working side by side, sharing your pack at [pack location]. Whenever you want to change who does what, or add another agent, just paste the start prompt into the agent that maintains your pack."
-- **No tools (snapshot only):** "Your pack is ready as a snapshot. Save it in your own storage; I can't keep it up to date from here. Whenever you want to work with another agent, just paste the start prompt again."
-
-Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
-
-End of references/fixed-wordings/final-lines.md: 15 lines.
------ END OF FILE: references/fixed-wordings/final-lines.md -----
-
------ FILE: references/pack/8-the-pack.md -----
-# The pack
-
-Purpose: what goes in the user's pack and where it lives (8.1 to 8.6).
-
-Each file has an empty template in [templates](../../templates/).
-
-## 8.1 Where it lives, and what it reveals
-One folder in the user's storage. The agents, their platforms and the storage provider can read it; polyagentous never receives it. The whole pack is confidential: even dates and routine cards reveal patterns. So entries are short, dates are used rather than exact times where that's enough, ordinary working details such as account names, handles, email addresses and phone numbers are recorded plainly so agents don't confuse accounts (a full email address only where sharing needs it, and kept out of the ledger where possible), truly sensitive data follows the user's recorded choice (10.2), and the checkpoint is cleared when a journey ends.
-
-## 8.2 Core files
-| File | What it holds |
-| --- | --- |
-| 00 Index | "You don't need to open or edit these files; your agent maintains them." What's where, and the progress checkpoint. |
-| 01 Profile, rules & preferences | Who the user is, the standing rules, and how the user likes things done and writes. |
-| 02 Areas | The areas of life and work. Created only when needed; areas can start as headings in 01. |
-| 03 Routines | A one-line index at the top (name, status, next run, owner, run by), then one card per routine (8.4). |
-| 04 Shared state | Small append-only logs more than one agent needs. Created only when needed. |
-| 05 Connectors, website logins & accounts | Real account names and handles, the actual access of each connection and website login (site and account), session notes, where memory blocks were pasted, and "to remove this access later" reference routes. Never passwords. |
-| 06 Sensitivity register | The user's sensitivity choice, truly sensitive items by kind and how each is handled, and the default exclusions. Read first. |
-| 06v Opted-in values | Only values the user chose to store, by catch-all or item by item. Opened just in time, never during a handover read. A separate file, not a separate permission. Absent if there are none. |
-| 07 Ledger | The maintainer (platform and account name); ownership by area, file and subsection, with "run by" (8.6); handover entries (the code's check value: its salt and SHA-256 hash, never the code itself; expiry in UTC, pack owner account, receiving account and access level, intended destination, destination confirmed, plain status, confirmed pause time per routine, "Go" expiry, evidence); the request list as a one-line index, including open items; backups; each agent's last-read changelog entry ID. |
-| 08 Changelog | History only. One entry per change, each with a unique ID. |
-
-**One format:** all core files are plain Markdown text files, in the templates and in storage, because every agent can read and write them and changes stay easy to compare. The storage test in 3.2 covers creating, editing in place and appending in this format. They're written for humans too: clear headings, short sections, **bold labels** before fields so a person can scan them on a phone, a one-line purpose at the top of each file, tables or lists only where they help, and no machine-only syntax or dense key-value lists. The templates show this structure.
 ===== END OF PART 6 OF 10 =====
