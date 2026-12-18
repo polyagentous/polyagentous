@@ -1,7 +1,155 @@
 POLYAGENTOUS SKILL, PART 10 OF 10
-Skill date: 18 December 2026. Lines between the markers: 4.
-Checksum: 1c43cc32e19f3d862dd230f66ef2bb2d06aad43e67cc28a2a5dba3891d9d125b (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 18 December 2026. Lines between the markers: 152.
+Checksum: 701f23d7cc5b808b2cfab0b5d8a9c24cc7ae7ba97fc589d1b0ac1e15e430c48e (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 10 OF 10 =====
+No values here, ever. Values the user chose to store live in 06v. Secrets never go in the pack. Ordinary working details travel normally and aren't listed here.
+
+- **User's choice for truly sensitive data, in the plain words shown to the user (names only, no values — ask me when you need one / store the actual values / decide item by item):**
+- **Chosen on (date):**
+
+## Truly sensitive items
+
+| Kind | Handling (name only: where it's kept, no value / value stored in 06v / ask in chat, only if the user kept it out) |
+| --- | --- |
+
+## Left out by default
+
+- Private messages
+- Contact lists
+- Other people's details
+
+End of templates/06-sensitivity-register.md: 21 lines.
+----- END OF FILE: templates/06-sensitivity-register.md -----
+
+----- FILE: templates/06v-opted-in-values.md -----
+# 06v Opted-in values
+
+Purpose: values the user chose to keep in the pack, by catch-all or item by item. Created only when the first value is stored.
+
+Never secrets (10.2). A separate file, not a separate permission: any agent with access to the pack folder can open it, unless the user declined that at a handover and it was moved out (2.5). Opened just in time, never during a handover read, and never repeated in chats, logs or summaries.
+
+## Value
+
+- **Kind:**
+- **Value:**
+- **Opted in on (date):**
+
+End of templates/06v-opted-in-values.md: 13 lines.
+----- END OF FILE: templates/06v-opted-in-values.md -----
+
+----- FILE: templates/07-ledger.md -----
+# 07 Ledger
+
+Purpose: who owns and maintains what, handovers, requests, open items and backups.
+
+## Handover entries
+
+- **Status (issued / destination confirmed / pack checked / storage tested / confirmation sent / closing verified / Go pending / active / partial / context-only / rolled back):**
+- **"Go" expiry (date and time in UTC):**
+- Code check value (salt and SHA-256 hash; the code itself is never stored; an expired code is never valid):
+- **Expiry (date and time in UTC):**
+- **Pack owner account (real name or handle):**
+- **Receiving storage account (real name or handle) and access (owner / editor / viewer):**
+- **Intended destination (platform, platform account, and storage account if different):**
+- Destination confirmed by the user in 3.1 (yes / not yet; recorded by the new agent; your current agent asks you again at closing):
+- Privacy and training check on the new platform (done / skipped, open item; never record skipped as done):
+- Pauses, per routine (confirmed pause time, last run and identifier where available; no links with tokens, no session IDs):
+- **Evidence summary (results only; no links with tokens, no session IDs):**
+
+## Maintainer
+
+- **Platform:**
+- **Account (real name or handle):**
+
+## Ownership
+
+| Area, routine, connector, file or subsection | Owner (agent, exactly one) | Run by (the owner, or a teammate it coordinates) | Agreed on (date) |
+| --- | --- | --- | --- |
+
+Side by side, this table is the agreed allocation from 4.3: one owner per area, routine and connector, or everything kept with the current agent for now.
+
+## Requests and open items
+
+One line per item. Agents read this index, then only the items that are open for them.
+
+| ID | For (agent) | What | Status | Acknowledged |
+| --- | --- | --- | --- | --- |
+
+## Backups
+
+| Date | Where (provider and folder only; no links with tokens, no session IDs) | What it holds |
+| --- | --- | --- |
+
+## Last-read changelog entry per agent
+
+| Agent | Last-read entry ID |
+| --- | --- |
+
+## Agent subsections
+
+Each agent writes only its own subsection here, in this format.
+
+### Agent: platform and account name
+
+- **Ownership (pending / active), by area:**
+- **Evidence summary (results only; no links with tokens, no session IDs):**
+- Job identifiers (only where the platform gives them, kept minimal; no links with tokens, no session IDs):
+- **Open items for this agent (IDs):**
+
+End of templates/07-ledger.md: 59 lines.
+----- END OF FILE: templates/07-ledger.md -----
+
+----- FILE: templates/08-changelog.md -----
+# 08 Changelog
+
+Purpose: the history of the pack, one entry per change. History only.
+
+| Entry ID | Date | Agent | What changed |
+| --- | --- | --- | --- |
+
+End of templates/08-changelog.md: 8 lines.
+----- END OF FILE: templates/08-changelog.md -----
+
+----- FILE: templates/translation-file.md -----
+# Translation file
+
+Purpose: how one agent applies this pack on its own platform. One per agent, edited only by that agent.
+
+It isn't private: everyone who can read the pack can read it, so identifiers are kept to a minimum.
+
+## About this agent
+
+- **Platform:**
+- **Account (real name or handle):**
+- **Actual access to the pack, and the user's choice (1.7):**
+
+## How this agent works
+
+- **Memory model:**
+- **Routine engine:**
+- **Delivery:**
+- Card hashes (where this agent keeps its manifest, a place only it can write, never here; 10.3):
+- **Persona mapping and where it keeps state:**
+- **Known losses:**
+- **Teammates it coordinates on this platform (per teammate:** inventory, pause, resume and revoke, each by the coordinator, by user checklist, or unavailable, see 8.6; or none):
+- **Ping channel and recorded sender (or none; no links with tokens):**
+
+## Connectors, website logins and sessions it created
+
+Provider and where to revoke only; no links with tokens, no session IDs.
+
+| Service or site | Account (real name or handle) | Created on | To remove this access later (reference only) |
+| --- | --- | --- | --- |
+
+## Capabilities
+
+| Capability | Evidence (observed / platform-reported / untested) | Last verified |
+| --- | --- | --- |
+| Writing to storage | | |
+| Scheduling routines | | |
+| Delivering proactively | | |
+| Hashing (SHA-256 test, 1.2) | | |
+| Private place for the manifest (read back word for word, 10.3) | | |
 | Removing pack sharing itself (10.5) | | |
 
 End of templates/translation-file.md: 42 lines.

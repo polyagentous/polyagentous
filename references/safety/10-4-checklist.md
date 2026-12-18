@@ -7,7 +7,7 @@ Compulsory, run by the agent; the user sees only the result. It lives here, in t
 **Open items (never stop the check):** a stale progress checkpoint; "destination confirmed: not yet" or a handoff still waiting to be pasted on arrival; paused routines before Go; an incomplete teammate roster; representative rather than exhaustive routine cards; missing proactive-delivery evidence; pending clean-up; a routine status marked "unclear, review later".
 1. Core files present. A stale checkpoint is an open item, and the agent that issued or replaced a handover code updates the checkpoint and changelog in the same step (2.5).
 2. Every active routine has a complete card, and every standing approval on it was confirmed by the user in this chat for that routine (one from another platform counts only once confirmed here).
-3. No secrets (non-negotiable 2); truly sensitive items follow the user's recorded choice (pointers, catch-all 06v, or item by item); exclusions respected.
+3. No secrets (non-negotiable 2); truly sensitive items follow the user's recorded choice (names only with no values, stored values, or item by item); exclusions respected.
 4. Security steps done or reminder set; actual access recorded.
 5. Ledger and changelog up to date, one canonical home per item.
 6. Before a handover only: pause plan ready, usage note made (what the chosen security level asks of the user day to day, in one line), check frequency stated, and the handover entry recorded (the code's check value, expiry, intended destination), plus a light restore test on one routine.
