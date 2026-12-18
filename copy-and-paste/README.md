@@ -20,7 +20,7 @@ Skill date: 18 December 2026.
 | [Part 1 of 9](part-1-of-9.txt) | 6f59cccf4f342dfd04af85ef53fc87691229bdfbffb22271128e979e3ce02cd7 |
 | [Part 2 of 9](part-2-of-9.txt) | 0ea1fd13aa8cc70a2fe4ae8c7fab8b0cec6be35a94dbb74b7e3aa7d20263bc88 |
 | [Part 3 of 9](part-3-of-9.txt) | 5db90cc1edf4a8c9d37699be38bbcaacf541d39da95b4345b49058d76fcccdb6 |
-| [Part 4 of 9](part-4-of-9.txt) | 0559607feb56ef8a64235587d8573a07be84b713d787f9d1e420e95eb783bd91 |
+| [Part 4 of 9](part-4-of-9.txt) | 73e59b6053fb3e6d5a99d85d029aa6845d63626b00eb6fba27b1853fca022f05 |
 | [Part 5 of 9](part-5-of-9.txt) | 7e524ad98425d2e0531f4a1de2f628d4a11755deabb57aa0ba0f51cf17078449 |
 | [Part 6 of 9](part-6-of-9.txt) | cf73665ad68805684510d0a3a4ca397f8a3d56b395742189e0faca13f4ff1874 |
 | [Part 7 of 9](part-7-of-9.txt) | 46fa4173ff3ab2dd4be13b375da91c4a05557e136652ba2bef60c5296cbd7402 |

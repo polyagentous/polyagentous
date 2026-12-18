@@ -1,8 +1,9 @@
 POLYAGENTOUS SKILL, PART 4 OF 9
-Skill date: 18 December 2026. Lines between the markers: 57.
-Checksum: 0559607feb56ef8a64235587d8573a07be84b713d787f9d1e420e95eb783bd91 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 18 December 2026. Lines between the markers: 58.
+Checksum: 73e59b6053fb3e6d5a99d85d029aa6845d63626b00eb6fba27b1853fca022f05 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 4 OF 9 =====
 - I state my actual access. If the pack or ledger already records the user's access choice for this storage, I reuse it and confirm it in one line instead of asking again; otherwise I offer the same capability-checked choice as in 1.7, and say plainly that I only read and write inside the pack folder. My account name, access and that choice go in my translation file now, and into 05 at "active". Nothing is connected before 3.5.
+
 **3.3 Translation file.** It fills in its translation file (8.3). A core memory block is made only if its platform needs one pasted into a settings field: built only from what the user confirmed, checked against 06, nothing truly sensitive, shown in full with its length against the field limit, with a warning that chat and settings keep it. The user confirms the saved character count or that the last line is there. Where it was pasted is recorded in its translation file straight away, and in 05 at "active".
 
 **3.4 Routine plan.**
