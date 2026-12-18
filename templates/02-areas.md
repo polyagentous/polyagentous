@@ -4,8 +4,8 @@ Purpose: the user's areas of life and work, in more detail than headings in 01. 
 
 ## Area
 
-- Name:
-- What it covers:
-- Notes:
+- **Name:**
+- **What it covers:**
+- **Notes:**
 
 End of templates/02-areas.md: 11 lines.

@@ -4,9 +4,9 @@ Purpose: who the user is, the rules they set in chat, and how they like things d
 
 ## Profile
 
-- Name the user wants to be called:
-- Language:
-- Timezone rule (follow me, or fixed):
+- **Name the user wants to be called:**
+- **Language:**
+- **Timezone rule (follow me, or fixed):**
 
 ## Standing rules
 

@@ -5,9 +5,9 @@ Purpose: upkeep, resume, the fast lane, returns and third agents.
 **Bold** marks the recommended option.
 
 ## Afterwards
-- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, the index lines at the top of 03 and 07, and the cards or entries that are due (9).
-- **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then opted-in values are confirmed and added item by item (2.3).
-- **Opt-ins:** opted-in values are listed by kind only, never their values, for keep-or-remove before Paste 2 at every handover (2.5).
+- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, then updates its own last-read entry ID in the ledger in the same step (its own appends count too, so it never re-reads or misses its own changes), the index lines at the top of 03 and 07, and the cards or entries that are due (9).
+- **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then values the user chose to store are added under their recorded choice, catch-all or item by item (2.3).
+- **Opt-ins:** stored values are listed by kind only, never their values, for keep-or-remove before the handoff message at every handover (2.5).
 
 ## Resume, fast lane, returns and third agents
 - **Resume:** the checkpoint (chapter, step, pending paste, date) lives in 00 and is updated at chapter boundaries and paste moments. After an interruption, compaction or a new chat, the agent reloads SKILL.md, the current Part and the checkpoint, and an unfinished journey is offered first: **Resume where we stopped** / Start something new. On resume the agent says exactly what was saved and what must be redrafted. If it can't find the pack, it asks where it is: the checkpoint helps, but isn't the only way back.

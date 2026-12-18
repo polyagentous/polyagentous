@@ -1,6 +1,6 @@
 # 04 Shared state
 
-Purpose: small append-only logs that more than one agent needs. Created only when needed.
+Purpose: small notes more than one agent needs, for example a log both agents add to. Created only when needed.
 
 Large, sensitive or fast-changing state stays outside the pack, with dated snapshots at handover.
 
