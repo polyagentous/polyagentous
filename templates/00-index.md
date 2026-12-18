@@ -23,9 +23,9 @@ You don't need to open or edit these files; your agent maintains them.
 
 Chapter and step only, never content. Cleared when a journey ends.
 
-- Chapter:
-- Step:
-- Pending paste:
-- Date:
+- **Chapter:**
+- **Step:**
+- **Pending paste:**
+- **Date:**
 
 End of templates/00-index.md: 31 lines.

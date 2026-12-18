@@ -15,7 +15,7 @@ polyagentous helps you take who you are, your context, your rules, your preferen
 - **Full move:** your pack is built, and your new AI agent takes over everything that can move in v1 from your current agent and any teammates it coordinates; anything else, such as a teammate that can't be inventoried or coordinated, is named as not moving.
 - **Several agents side by side:** your pack is built, the work is split, and your agents share the pack. You start with one extra agent, and gradually add more. To add more, paste the start prompt into the agent that maintains your pack; it can hand over the areas it looks after itself or coordinates on the same platform.
 
-The process is simple: choose your scenario, copy one start message, paste it into the AI you use today, then follow a short series of click-through questions. The friendly front door is [polyagentous.github.io](https://polyagentous.github.io/), with a **Copy the start message** button; this repository is the official source behind it.
+The process is simple: choose your scenario, copy one start message (it carries your chosen scenario), paste it into the AI you use today, then follow a short series of click-through questions. The friendly front door is [polyagentous.github.io](https://polyagentous.github.io/), with a **Copy the start message** button; this repository is the official source behind it.
 
 ## Start here
 
@@ -31,12 +31,12 @@ Agents: only start if the user asks.
 
 ~~~text
 POLYAGENTOUS
-Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/9295d84fa2c9b3bd58dd409c3b4ccc9bbd007524/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
+Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/b0c9ed586d8bfee10436810416f266c4de25ca0d/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
 ~~~
 
 Can't your AI open links? No problem: use the [copy-and-paste parts](copy-and-paste/) from this same page instead, for a snapshot only. Open each part, copy everything in it, and paste it into your AI as its own message, in order. Then paste the start prompt above. Compare the checksums with the table there; your AI must compute them with a tool, or stop.
 
-## How it goes
+## How it works
 
 In short: for a pack only, you paste the start prompt and answer a short series of questions; for a full move or several agents, you also paste a handoff into your new agent, paste its confirmation back into your current agent, and say "Go polyagentous".
 
@@ -52,11 +52,11 @@ What your AI knows about you is spread across chats, settings and the AI's inter
 
 I use more than one AI agent, and every switch meant days of prompting and copy-pasting context between agents. I also repeatedly had to re-explain things to the new agents, and correct new agents in the way I like things done. I wanted that context to be mine, in my own storage, ready for whichever agent comes next, or for use by multiple agents. That way, I can easily make use of new exciting features, the best priced products, and even coordinate tasks between agents to optimise (free) token usage. In case one agent goes down, I can just continue the work with the next straight away.
 
-## How it works
+## What happens, step by step
 
 - Your agent asks a short series of click-through questions, speeding things up with recommended answers marked.
 - You draft your pack with your agent in the chat; the agent checks what's sensitive, helps you secure your storage where you want it, and only then saves the pack there.
-- Security is baked in: agents are instructed never to store passwords, codes, keys or other secrets, and to keep highly sensitive things, such as bank details, identity numbers and health information, out of the pack: it only says where they're kept. Children's names, schools and schedules are left out by default.
+- Security is baked in: agents are instructed never to store passwords, codes, keys or other secrets. Ordinary working details, such as account names and phone numbers, travel with your pack so a new agent isn't half-blind. For truly sensitive things, such as bank details, identity numbers and health information, you choose up front: pointers only, values stored in a separate file, or decide item by item. Children's names, schools and schedules are left out by default.
 - For a move, your current agent provides you with a short handoff to paste into your new agent. It's instructed to check it's the right one, read the pack carefully, prepare your routines (scheduled tasks) and give you a confirmation to paste back. Every message you must copy from one agent to another is given on its own as one simple copyable message. When you say "Go polyagentous", it switches on.
 - Want more security depth? The Strict security level adds extra checks. The full specification is in [SKILL.md](SKILL.md), [references](references/) and [templates](templates/).
 
@@ -89,5 +89,8 @@ Something didn't work, or have an idea? Open an issue with one of the two forms.
 - Moving areas looked after by an agent on another platform, or one your current agent can't coordinate
 - Moving areas from several owners at once
 - Area-scoped packs, so an agent only sees the areas it needs
+- A formal handover state machine beyond the plain states and outcomes in v1
+- Preparing drafts while the user is away (unattended mode)
+- Platform-specific connector preflight and storage adapters
 
 </details>

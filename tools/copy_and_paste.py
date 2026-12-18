@@ -48,16 +48,9 @@ def sources():
 def check_skill_map():
     """Every reference and template is named in SKILL.md, and every path SKILL.md names exists."""
     skill = (ROOT / "SKILL.md").read_text(encoding="utf-8")
-    missing = [f for f in sources()[1:] if
-               (f[len("references/"):] if f.startswith("references/") else f[len("templates/"):-3]) not in skill]
-    named = re.findall(r"\b((?:journey|fixed-wordings|pack|safety)/[\w.-]+\.md)", skill)
-    absent = [n for n in named if not (ROOT / "references" / n).exists()]
-    listed = re.search(r"^Templates:.*?\.md: (.*)$", skill, re.M)
-    if not listed:
-        sys.exit("SKILL.md has no template list.")
-    for name in re.findall(r"([0-9a-z][\w-]*)(?: \([^)]*\))?(?:,|\.$)", listed.group(1).replace("and ", "")):
-        if not (ROOT / "templates" / (name + ".md")).exists():
-            absent.append("templates/%s.md" % name)
+    missing = [f for f in sources()[1:] if f not in skill]
+    named = re.findall(r"(?<![\w/])((?:references|templates)/[\w./-]+\.md)", skill)
+    absent = [n for n in named if not (ROOT / n).exists()]
     if missing or absent:
         sys.exit("SKILL.md load map out of step. Not named: %s. Named but absent: %s." % (missing, absent))
 

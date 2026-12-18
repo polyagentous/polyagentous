@@ -1,8 +1,8 @@
-# Paste 1: the start prompt
+# The start prompt
 
 Purpose: the start prompt, word for word.
 
-The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in Paste 2, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
+The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in the handoff message, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route). The landing page adds one line directly after POLYAGENTOUS, "Goal: [pack only / full move / several agents side by side]", carrying the scenario the user chose there; the agent takes it as their answer and confirms it in one line instead of asking the goal again (1.5).
 
 ~~~
 POLYAGENTOUS

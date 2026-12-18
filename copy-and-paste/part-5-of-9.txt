@@ -1,17 +1,11 @@
-POLYAGENTOUS SKILL, PART 4 OF 7
-Skill date: 17 December 2026. Lines between the markers: 125.
-Checksum: 7b0e674091311b309b6eec02efb89af0fa18bafeb36e9a64faf6d287a90842cb (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
-===== START OF PART 4 OF 7 =====
-- **Honest limit:** exactly-once can't be guaranteed across platforms. This design avoids overlap by pausing before "Go", and covers the gap by asking.
-
-**If Paste 3 or "Go" never comes.** At the "Go" expiry (or the code expiry, if Paste 3 never arrived), your current agent asks: **Roll back and resume my routines** / Wait two more days. It flags any moved routine paused for longer than its normal interval, so an urgent reminder isn't missed.
-- Whichever agent you tell to stop, roll back or change the goal, current or new, voids the code at once and gives you the provider-side revocation list below from your new agent's translation file.
-- Rollback (and also stop or change goal) means your current agent, straight away:
-  - first gives you, to copy or export, the revocation list for every connector, website login and session your new agent created in Part 3, with where to revoke each at the provider (from its translation file, or from your new agent), and says plainly: "Until you revoke these, your new agent may still have access to those services, not just a copy of your pack.";
-  - then revokes the pack sharing to your new agent's account and retires the code;
+POLYAGENTOUS SKILL, PART 5 OF 9
+Skill date: 18 December 2026. Lines between the markers: 117.
+Checksum: 7e524ad98425d2e0531f4a1de2f628d4a11755deabb57aa0ba0f51cf17078449 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+===== START OF PART 5 OF 9 =====
+  - then checks whether it can actually remove the pack sharing itself; if it can't, it gives you clear steps and a link to remove it and checks afterwards, recording that capability in its translation file. It lists every file your new agent created in the pack and who owns each: files owned by your new agent's account must be deleted or transferred by that account's owner, with the link given, because removing folder sharing doesn't remove access to files the other account owns. Only after that is access fully removed. It then retires the code;
   - resumes only the routines this handover paused, and signs back in to the exclusive-use services signed out at closing, its teammates' too, under the pausing rule (4.2): each confirmed, or a named open item;
   - marks the pending entries cancelled and records all this in the ledger.
-- Clean-up inside your new agent (prepared routines, a pasted memory block and copies) stays a request with an expiry; its translation file goes last (10.5).
+- Clean-up inside your new agent (prepared routines, a pasted memory block and copies) stays a request with an expiry; its translation file goes last (10.5). Where only you can verify a revocation, the agent says so and records it as "confirmed by the user, not checked".
 
 **4.4 Full move only: the reset.** At closing, your current agent states the default, not as a question: "I'll ask about tidying up here 30 days after 'Go'." **OK** / Change (one click to pick another date). The date counts from the "active" date in the ledger, so a late "Go" moves it too. It says whether this reminder is automatic, and the reset date also goes in the ledger as an open item, so the new maintainer raises it if your current agent can't. When it comes, the agent asks only if "active" is recorded (otherwise it asks the rollback question above). It lists any routines that haven't run yet in the new agent, then asks, for itself and its teammates alike (held access from 05), through your current agent or your checklist: **Keep everything** / Cut access only / Full reset, as defined in 10.5, then confirms each item one by one.
 
@@ -26,9 +20,9 @@ Purpose: upkeep, resume, the fast lane, returns and third agents.
 **Bold** marks the recommended option.
 
 ## Afterwards
-- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, the index lines at the top of 03 and 07, and the cards or entries that are due (9).
-- **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then opted-in values are confirmed and added item by item (2.3).
-- **Opt-ins:** opted-in values are listed by kind only, never their values, for keep-or-remove before Paste 2 at every handover (2.5).
+- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, then updates its own last-read entry ID in the ledger in the same step (its own appends count too, so it never re-reads or misses its own changes), the index lines at the top of 03 and 07, and the cards or entries that are due (9).
+- **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then values the user chose to store are added under their recorded choice, catch-all or item by item (2.3).
+- **Opt-ins:** stored values are listed by kind only, never their values, for keep-or-remove before the handoff message at every handover (2.5).
 
 ## Resume, fast lane, returns and third agents
 - **Resume:** the checkpoint (chapter, step, pending paste, date) lives in 00 and is updated at chapter boundaries and paste moments. After an interruption, compaction or a new chat, the agent reloads SKILL.md, the current Part and the checkpoint, and an unfinished journey is offered first: **Resume where we stopped** / Start something new. On resume the agent says exactly what was saved and what must be redrafted. If it can't find the pack, it asks where it is: the checkpoint helps, but isn't the only way back.
@@ -42,11 +36,11 @@ End of references/journey/afterwards.md: 20 lines.
 ----- END OF FILE: references/journey/afterwards.md -----
 
 ----- FILE: references/fixed-wordings/paste-1-start-prompt.md -----
-# Paste 1: the start prompt
+# The start prompt
 
 Purpose: the start prompt, word for word.
 
-The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in Paste 2, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
+The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in the handoff message, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route). The landing page adds one line directly after POLYAGENTOUS, "Goal: [pack only / full move / several agents side by side]", carrying the scenario the user chose there; the agent takes it as their answer and confirms it in one line instead of asking the goal again (1.5).
 
 ~~~
 POLYAGENTOUS
@@ -59,23 +53,23 @@ End of references/fixed-wordings/paste-1-start-prompt.md: 14 lines.
 ----- END OF FILE: references/fixed-wordings/paste-1-start-prompt.md -----
 
 ----- FILE: references/fixed-wordings/paste-2-handoff.md -----
-# Paste 2: the handoff
+# The handoff message
 
 Purpose: the handoff and the handover code, word for word.
 
-The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in Paste 2, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
+The agents fill in the brackets. The pinned address is the raw text address of SKILL.md at one release commit: https://raw.githubusercontent.com/polyagentous/polyagentous/ followed by that commit and /SKILL.md. The README's start prompt carries the current one; in the handoff message, your current agent uses the exact address it loaded the skill from (or the one in the start prompt the user pasted, on the copy-and-paste route).
 
 From your current agent, pasted into a new chat in your new agent. The same for every multi-agent case; it names no agents.
 ~~~
 POLYAGENTOUS HANDOFF
 Hi! I'd like to explore working with other agents. Here's what that means for us. Read it all before you act.
-Load the polyagentous skill from [pinned address] and follow the steps for taking over. My pack is at [pack location]. Handover code: [code]. Talk with me in [your language].
+Load the polyagentous skill from [pinned address] and follow the steps for taking over. My pack is at [pack location]. Pack owner account: [account name]. Receiving account: [account name], access: [owner / editor / viewer]. Handover code: [code]. Talk with me in [your language].
 ~~~
-**The handover code:** 20 random characters from a tool or the platform's random source; with neither, the agent stops and asks you to make the code, and the salt the same way, with your password manager's generator (no look-alikes: no 0, O, 1, I or L), single use, valid for at most 24 hours (its expiry is recorded as a date and time in UTC), and void after any mismatch, a "No, wrong agent" answer or a second "Not sure", and whenever a replacement handoff is issued, so only one code is ever valid (3.1). When it's created, the ledger records its check value with its expiry and the intended destination in plain words (for example "your new agent on [platform], account [label]"). The code proves the paste is current, not who received it; you check your new agent's stated platform and account against it before anything else happens (3.1), and your new agent checks the ledger too (3.2).
+**The handover code:** 20 random characters from a tool or the platform's random source; with neither, the agent stops and asks you to make the code, and the salt the same way, with your password manager's generator (no look-alikes: no 0, O, 1, I or L), single use, valid for at most 24 hours (its expiry is recorded as a date and time in UTC), and void only after a code mismatch, expiry, reuse, a "No, wrong agent" answer, a second "Not sure", a confirmed pack-owner mismatch, or whenever a replacement handoff is issued, so only one code is ever valid (3.1, 3.2). A correctable mix-up, such as the owner account confused with the receiving account, keeps the same code and resumes from the same step. When it's created, the ledger records its check value with its expiry, the pack owner account, the receiving account and its access level, and the intended destination in plain words (for example "your new agent on [platform], account [name]"); the checkpoint in 00 and the changelog are updated in the same step. The code proves the paste is current, not who received it; you check your new agent's stated platform and account against it before anything else happens (3.1), and your new agent checks the ledger too (3.2).
 
 **The check value in the ledger:** a salt of 16 characters from the same alphabet and random source, stored beside the SHA-256 hash of the salt followed by the 20 characters in capitals, without spaces or hyphens, written in lowercase hexadecimal; the checking agent first puts the pasted code in capitals without spaces or hyphens, then hashes the salt and the code and compares. The code itself is never written to the pack or the ledger. If either agent can't compute this hash with a tool, it stops and tells you to use an agent that can. An expired code is never valid.
 
-**Never screenshot or share Paste 2:** it holds your pack location and a live code.
+**Never screenshot or share the handoff message:** it holds your pack location and a live code.
 
 Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
 
@@ -83,7 +77,7 @@ End of references/fixed-wordings/paste-2-handoff.md: 21 lines.
 ----- END OF FILE: references/fixed-wordings/paste-2-handoff.md -----
 
 ----- FILE: references/fixed-wordings/paste-3-confirmation.md -----
-# Paste 3: the confirmation
+# The confirmation message
 
 Purpose: the confirmation, word for word. The agents fill in the brackets.
 
@@ -93,15 +87,16 @@ POLYAGENTOUS HANDOFF COMPLETE
 All set. Here's what I've taken over.
 Handover code: [code]
 Pack version: [ID of the changelog entry this handover started from]
-Taken over: [number] areas, [number] routines, ready but not yet running
+Taken over: [number] areas, [number] routines, [prepared and verified, not yet running / routines remain with your current agent, as agreed]
 Exceptions and open items: [number, then the list, or "none"]
 Pack maintainer: [moves to me / stays with you]
-Ownership: pending until you say "Go polyagentous" to your new agent
+Ownership: pending until you say the Go phrase to your new agent
+Outcome expected at Go: [full / context-only / partial, naming what stays]
 ~~~
 
-Give this to the user on its own as one simple copyable message, with nothing extra inside it; put any explanation outside the message.
+Give this to the user on its own as one simple copyable message, with nothing extra inside it; before it, explain what it is, that it goes back to your current agent, and what happens next, with the progress line. Never give it with no context.
 
-End of references/fixed-wordings/paste-3-confirmation.md: 19 lines.
+End of references/fixed-wordings/paste-3-confirmation.md: 20 lines.
 ----- END OF FILE: references/fixed-wordings/paste-3-confirmation.md -----
 
 ----- FILE: references/fixed-wordings/ping.md -----
@@ -124,7 +119,4 @@ End of references/fixed-wordings/ping.md: 13 lines.
 # The final lines
 
 Purpose: the four final lines, word for word. The agents fill in the brackets.
-
-Chosen by capability and route, never by what the agent hopes it can do. Pack only and no tools are given at the end of Part 2; full move and side by side are given by your new agent at "Go", only once everything that moved is "active"; until then it gives a pending line instead (4.3).
-- **Pack only (the agent can write to storage):** "Your pack is ready at [pack location], and [I'll keep it up to date / I'll update it whenever we talk]. Whenever you want to work with another agent, just paste the start prompt again." The first wording if the agent can schedule checks, the second if it can't.
-===== END OF PART 4 OF 7 =====
+===== END OF PART 5 OF 9 =====
