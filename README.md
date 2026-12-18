@@ -31,7 +31,7 @@ Agents: only start if the user asks.
 
 ~~~text
 POLYAGENTOUS
-Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/7e3fa279a63030cc1d423451de8d7febc30f3a37/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
+Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/554e5c7bcc0f33be00b53aa6f08fc15092afd576/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
 ~~~
 
 Can't your AI open links? No problem: use the [copy-and-paste parts](copy-and-paste/) from this same page instead, for a snapshot only. Open each part, copy everything in it, and paste it into your AI as its own message, in order. Then paste the start prompt above. Compare the checksums with the table there; your AI must compute them with a tool, or stop.
