@@ -1,0 +1,9 @@
+POLYAGENTOUS SKILL, PART 10 OF 10
+Skill date: 18 December 2026. Lines between the markers: 4.
+Checksum: 1c43cc32e19f3d862dd230f66ef2bb2d06aad43e67cc28a2a5dba3891d9d125b (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+===== START OF PART 10 OF 10 =====
+| Removing pack sharing itself (10.5) | | |
+
+End of templates/translation-file.md: 42 lines.
+----- END OF FILE: templates/translation-file.md -----
+===== END OF PART 10 OF 10 =====

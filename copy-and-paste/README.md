@@ -17,14 +17,15 @@ Skill date: 18 December 2026.
 
 | Part | SHA-256 checksum |
 | --- | --- |
-| [Part 1 of 9](part-1-of-9.txt) | 6f59cccf4f342dfd04af85ef53fc87691229bdfbffb22271128e979e3ce02cd7 |
-| [Part 2 of 9](part-2-of-9.txt) | 0ea1fd13aa8cc70a2fe4ae8c7fab8b0cec6be35a94dbb74b7e3aa7d20263bc88 |
-| [Part 3 of 9](part-3-of-9.txt) | 5db90cc1edf4a8c9d37699be38bbcaacf541d39da95b4345b49058d76fcccdb6 |
-| [Part 4 of 9](part-4-of-9.txt) | 73e59b6053fb3e6d5a99d85d029aa6845d63626b00eb6fba27b1853fca022f05 |
-| [Part 5 of 9](part-5-of-9.txt) | 7e524ad98425d2e0531f4a1de2f628d4a11755deabb57aa0ba0f51cf17078449 |
-| [Part 6 of 9](part-6-of-9.txt) | cf73665ad68805684510d0a3a4ca397f8a3d56b395742189e0faca13f4ff1874 |
-| [Part 7 of 9](part-7-of-9.txt) | 46fa4173ff3ab2dd4be13b375da91c4a05557e136652ba2bef60c5296cbd7402 |
-| [Part 8 of 9](part-8-of-9.txt) | 2283a2927178e48c777ecc7c1a5d97bb8e18cb2070a164e5b4d775a96c14df94 |
-| [Part 9 of 9](part-9-of-9.txt) | 50bd8fd6d3c48af6e3f5187aa5eca186a17e087a14a1ab32fc67a2fdf280aafe |
+| [Part 1 of 10](part-1-of-10.txt) | 5c4601034006a35be250aba975ad4207b3a78b159abeeca958dcdebca6573cc1 |
+| [Part 2 of 10](part-2-of-10.txt) | 524df481fdb2d9bbea98c8fdc8949568038cd25eacbbee30933b4c0f2e4ee786 |
+| [Part 3 of 10](part-3-of-10.txt) | a8e74cb837f5d1f10bb50711d61dad23a6a1c3da96a6fe21f1059951374303f4 |
+| [Part 4 of 10](part-4-of-10.txt) | 3f744065107f655a80950339d07a53eabcfb3df4c9e3b747119e3fbece355c05 |
+| [Part 5 of 10](part-5-of-10.txt) | 45348c0bc2ac46e641f2bc3ddf6c64c94f56289f517b85965297de9be3794daf |
+| [Part 6 of 10](part-6-of-10.txt) | 0834a2bc50ae8638083c45aab080685fd016e5066640875923a8e93dbbbf165d |
+| [Part 7 of 10](part-7-of-10.txt) | 26e83b5068f2c7e781b7b6555d3ce7ae0dd6bfc45bed457de8e2b757ed9fc64b |
+| [Part 8 of 10](part-8-of-10.txt) | 579ddff77534f6ea0e9e328fa3db71289825aaa0efb837c29c5d787b9d4dac98 |
+| [Part 9 of 10](part-9-of-10.txt) | ec3d7e948236e9ffb6ee2aafdea05e9b91c434026430bd8a89670f574e3237ce |
+| [Part 10 of 10](part-10-of-10.txt) | 1c43cc32e19f3d862dd230f66ef2bb2d06aad43e67cc28a2a5dba3891d9d125b |
 
 These parts are generated from SKILL.md, references and templates by tools/copy_and_paste.py. Don't edit them by hand.

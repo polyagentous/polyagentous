@@ -1,6 +1,6 @@
 # 9. Several agents side by side
 
-Purpose: how several agents share one pack: writing, requests, pings and reading.
+Purpose: how several agents share one pack: writing, requests, pings and reading. Side by side is testable without moving routines: split areas, both agents read the pack, ping/request route works, routines stay put until separately agreed.
 
 - **The split is the user's.** Routines follow their area by default. To add another agent, paste the start prompt into the agent that maintains your pack; in v1, only areas that agent looks after itself or coordinates through teammates on the same platform (8.6) can move. Exclusive-use services have one named owner; the other agent never signs in.
 - **Access isn't split:** both agents can read the whole pack.
