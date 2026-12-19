@@ -9,7 +9,7 @@ Portable Agent Pack: your AI context, ready for any agent. Experimental.
 
 ## Your AI knows you. Until you switch.
 
-polyagentous helps you take who you are, your context, your rules, your preferences and your routines with you, in a tidy pack in your own selected cloud storage. First, choose what you want:
+Switching AI assistants, adding a second personal AI agent, or running several AI agents side by side shouldn't mean losing your AI memory or starting from scratch. polyagentous is a free, open-source Agent Skill for portable AI context and memory: it helps you take who you are, your context, your rules, your preferences and your routines with you, in a tidy pack in your own selected cloud storage, and migrate them to a new agent when you want. First, choose what you want:
 
 - **Pack only:** your current AI agent builds your pack and keeps it up to date (or updates it whenever you talk, if it can't schedule).
 - **Full move:** your pack is built, and your new AI agent takes over everything that can move in v1 from your current agent and any teammates it coordinates; anything else, such as a teammate that can't be inventoried or coordinated, is named as not moving.
@@ -46,7 +46,7 @@ The diagram below shows the same steps, with icons for you, your current agent, 
 
 ## Why it matters
 
-What your AI knows about you is spread across chats, settings and the AI's internal memory that you can't easily take with you. Switching, or adding a second agent, usually means starting from scratch, or going through lengthy prompting. A pack you own changes that. And I've done the thinking on how to migrate smoothly and securely for you.
+What your AI knows about you is spread across chats, settings and the AI's internal memory that you can't easily take with you. That memory is the quiet lock-in: switching AI assistants, or adding a second agent, usually means starting from scratch, or going through lengthy prompting to re-teach everything. A portable pack you own changes that. And I've done the thinking on how to migrate your context and routines smoothly and securely for you.
 
 ## Why I built this
 
@@ -59,6 +59,17 @@ I use more than one AI agent, and every switch meant days of prompting and copy-
 - Security is baked in: agents are instructed never to store passwords, codes, keys or other secrets. Ordinary working details, such as account names and phone numbers, travel with your pack so a new agent isn't half-blind. For truly sensitive things, such as bank details, identity numbers and health information, you choose up front: names only with no values (your agent asks you when it needs one), values stored in a separate file, or decide item by item. Children's names, schools and schedules are left out by default.
 - For a move, your current agent provides you with a short handoff to paste into your new agent. It's instructed to check it's the right one, read the pack carefully, prepare your routines (scheduled tasks) and give you a confirmation to paste back. Every message you must copy from one agent to another is given on its own as one simple copyable message. When you say "Go polyagentous", it switches on.
 - Want more security depth? The Strict security level adds extra checks. The full specification is in [SKILL.md](SKILL.md), [references](references/) and [templates](templates/).
+
+## Common questions
+
+**How do I switch AI assistants without losing what my AI knows about me?**
+Paste the polyagentous start message into the AI you use today. It builds a portable pack of your context, rules, preferences and routines in your own cloud storage, then hands it to your new agent with a safety check and a rollback if you change your mind.
+
+**Can I use two or more AI agents side by side?**
+Yes. Several agents can share the same pack, with one owner agreed per area, routine and connection, so nothing runs twice.
+
+**Is polyagentous another AI assistant or platform?**
+No. It is a free, open-source set of instructions your existing agents follow. There is no new account and no new home to move into; your pack lives in storage you own.
 
 ## Disclaimer
 
