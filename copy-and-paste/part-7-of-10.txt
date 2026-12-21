@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 7 OF 10
-Skill date: 18 December 2026. Lines between the markers: 69.
+Skill date: 22 December 2026. Lines between the markers: 69.
 Checksum: f0b0ed286ba2b078801783918e601433ecdaef390101e2c352c353468de6d988 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 7 OF 10 =====
 - **Context-only:** "Your polyagentous agent pack is taken over and ready at [pack location]. Your routines and pack upkeep stay with your current agent, as you agreed; nothing is running twice. Whenever you want to move the routines too, just paste the start prompt into the agent that maintains your pack."

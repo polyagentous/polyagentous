@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 8 OF 10
-Skill date: 18 December 2026. Lines between the markers: 64.
+Skill date: 22 December 2026. Lines between the markers: 64.
 Checksum: e53d582cfad2b263f090d6fc73e013990fa4eaf87ec9aaed2736f7557c6f9bc7 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 8 OF 10 =====
 - **Adding to shared files:** every entry and request gets a unique ID. The agent re-reads just before writing, appends where the connector allows, and where it can only rewrite whole files, rewrites only when nothing changed since that re-read; then it checks its own entry and the one before afterwards. On a clash it retries once, then stops and shows both versions to the user.

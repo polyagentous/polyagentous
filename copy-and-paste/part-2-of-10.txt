@@ -1,10 +1,16 @@
 POLYAGENTOUS SKILL, PART 2 OF 10
-Skill date: 18 December 2026. Lines between the markers: 47.
-Checksum: c754493be3314c655e7aa1f948c5d18dbeb901f65dc9707b9a21f8c13a4218fc (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 22 December 2026. Lines between the markers: 53.
+Checksum: 11766f47fbb5fe88d5e4cd24bc1baa255cbd47e7aa7632a8fc67f3403fc0a61f (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 2 OF 10 =====
+- Talk with the user in their own language. Say "polyagentous agent pack" at first mention in each message or stage, then "pack". Never use internal labels with the user (no "Paste 1/2/3", no step numbers): call them by what they are, for example "the handoff message for your new agent" or "the confirmation from your new agent". Refer to yourself as "I" or by your own name; use "your current agent" or "your new agent" only for the other agent, and name an agent explicitly instead of an unclear "I" when you mean a specific one.
+- Use the fixed wordings exactly.
+- Whenever the user must copy any text, between agents or anywhere else, including short phrases like "Go polyagentous", give it on its own as one distinctive embedded text block with a copy symbol where the platform supports it, containing only that text, with nothing extra inside it; never as a file attachment the user must download to copy. Put any explanation or instruction outside that message, before it: what it is, where it goes, and what happens next. Never give the same copyable text twice.
+
+## Scope
+
 Personal cloud agents. An agent without tools, or that can't write to storage, makes a snapshot only. Only the agent that maintains the pack starts a handover, and only for areas it looks after itself or coordinates through teammates on the same platform (8.6). Local storage, local models and enterprise use are out of scope: stop if the agent or the storage account is provided or controlled by an employer, a school or university, or a client (1.1).
 
-End of SKILL.md: 79 lines.
+End of SKILL.md: 83 lines.
 ----- END OF FILE: SKILL.md -----
 
 ----- FILE: references/journey/part-1-start.md -----

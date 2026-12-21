@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 10 OF 10
-Skill date: 18 December 2026. Lines between the markers: 152.
+Skill date: 22 December 2026. Lines between the markers: 152.
 Checksum: 701f23d7cc5b808b2cfab0b5d8a9c24cc7ae7ba97fc589d1b0ac1e15e430c48e (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 10 OF 10 =====
 No values here, ever. Values the user chose to store live in 06v. Secrets never go in the pack. Ordinary working details travel normally and aren't listed here.
