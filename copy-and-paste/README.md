@@ -13,12 +13,12 @@ Each part says its number, the skill date, how many lines it holds and its own c
 
 The checksum is the SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation. The same checksums are listed below.
 
-Skill date: 18 December 2026.
+Skill date: 22 December 2026.
 
 | Part | SHA-256 checksum |
 | --- | --- |
-| [Part 1 of 10](part-1-of-10.txt) | 0c2a4c8a4eb643059f93597fc108631f23f4881ee14880b0b9ba99d7b2f1e7f0 |
-| [Part 2 of 10](part-2-of-10.txt) | c754493be3314c655e7aa1f948c5d18dbeb901f65dc9707b9a21f8c13a4218fc |
+| [Part 1 of 10](part-1-of-10.txt) | 2efc8d0ae8d9eabc05d4186f129b1f8d7a3e91f2f57734a92c218fe058d05d55 |
+| [Part 2 of 10](part-2-of-10.txt) | 11766f47fbb5fe88d5e4cd24bc1baa255cbd47e7aa7632a8fc67f3403fc0a61f |
 | [Part 3 of 10](part-3-of-10.txt) | 6736c7045dfcfe815ffea672bdf2ef059618bc16c7d72d43bce43f96c6f06656 |
 | [Part 4 of 10](part-4-of-10.txt) | db849317b5cb1b6fa60dc3de0a3c8b86b85e748732119fa035d85244d075af73 |
 | [Part 5 of 10](part-5-of-10.txt) | e79599accdb7f7483e9fc577d82aee49837d39a55c191529a07e0abeb32c029a |

@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 5 OF 10
-Skill date: 18 December 2026. Lines between the markers: 43.
+Skill date: 22 December 2026. Lines between the markers: 43.
 Checksum: e79599accdb7f7483e9fc577d82aee49837d39a55c191529a07e0abeb32c029a (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 5 OF 10 =====
 **3.6 Owner entries and the confirmation.** In my own ledger subsection I write pending ownership, that the user confirmed the destination in 3.1, and an evidence summary (test results, next runs). Where the platform gives them, I list actual job identifiers, kept minimal. I add one changelog entry (the named exception in 9). Only if your current agent's translation file shows it can't schedule do I set the two-day "Go" reminder myself. Then, with the explanation first (what the confirmation is, that it goes back to your current agent, what happens next, and the progress line), I give the confirmation as its own copyable message (references/fixed-wordings/paste-3-confirmation.md), never on its own without that context.

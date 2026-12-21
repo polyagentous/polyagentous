@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 6 OF 10
-Skill date: 18 December 2026. Lines between the markers: 116.
+Skill date: 22 December 2026. Lines between the markers: 116.
 Checksum: c738ebbbdb873f443c617a69c10f0744e682936ebf132716131744105638997a (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 6 OF 10 =====
 **4.4 Full move only: the reset.** At closing, your current agent states the default, not as a question: "I'll ask about tidying up here 30 days after 'Go'." **OK** / Change (one click to pick another date). The date counts from the "active" date in the ledger, so a late "Go" moves it too. It says whether this reminder is automatic, and the reset date also goes in the ledger as an open item, so the new maintainer raises it if your current agent can't. When it comes, the agent asks only if "active" is recorded (otherwise it asks the rollback question above). It lists any routines that haven't run yet in the new agent, then asks, for itself and its teammates alike (held access from 05), through your current agent or your checklist: **Keep everything** / Cut access only / Full reset, as defined in 10.5, then confirms each item one by one.
