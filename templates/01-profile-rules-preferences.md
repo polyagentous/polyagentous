@@ -20,10 +20,16 @@ How the user likes things done, and how they write.
 
 -
 
+## Working preferences and lessons
+
+What has been learned about working with the user: what works, what to avoid, and corrections they have made. One lesson per line, each ending "from you, [date]" where the user said or confirmed it.
+
+-
+
 ## Areas
 
 Short headings for the user's areas of life and work, until 02 Areas is needed.
 
 -
 
-End of templates/01-profile-rules-preferences.md: 29 lines.
+End of templates/01-profile-rules-preferences.md: 35 lines.

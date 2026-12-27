@@ -1,7 +1,63 @@
 POLYAGENTOUS SKILL, PART 10 OF 10
-Skill date: 22 December 2026. Lines between the markers: 152.
-Checksum: 701f23d7cc5b808b2cfab0b5d8a9c24cc7ae7ba97fc589d1b0ac1e15e430c48e (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 28 December 2026. Lines between the markers: 209.
+Checksum: 2bc4d5b45bb32a6f8455679eb55559eedeb8de3f05a61ff630f453c7c19d7809 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 10 OF 10 =====
+- **Delivery destination:**
+- **Outgoing action and logins used (or none):**
+- **Approval (none / standing / always fresh):**
+- **Status (active / paused / unclear, review later):**
+
+The card records an approval; it never creates one. The card's hash sits only with the agent, never in the pack (10.3). Re-timing happens when the user says so, or at run time where the platform shows the timezone.
+
+End of templates/03-routines.md: 31 lines.
+----- END OF FILE: templates/03-routines.md -----
+
+----- FILE: templates/04-shared-state.md -----
+# 04 Shared state
+
+Purpose: small notes more than one agent needs, for example a log both agents add to. Created only when needed.
+
+Large, sensitive or fast-changing state stays outside the pack, with dated snapshots at handover.
+
+## Log
+
+| Entry ID | Date | Agent | Entry |
+| --- | --- | --- | --- |
+
+End of templates/04-shared-state.md: 12 lines.
+----- END OF FILE: templates/04-shared-state.md -----
+
+----- FILE: templates/05-connectors-logins-accounts.md -----
+# 05 Connectors, website logins & accounts
+
+Purpose: which services and websites each agent uses, with what access, and how to revoke it. Never passwords.
+
+Accounts are named by their real names or handles so agents don't confuse them; a full email address only where sharing needs it. Never passwords or secrets.
+
+## Connection or website login
+
+- **Service or site:**
+- **Account (real name or handle):**
+- **Owner agent (exactly one; side by side, from the agreed allocation in 4.3):**
+- **Used by (agent, or the teammate that holds it):**
+- **Actual access (and the user's choice, 1.7):**
+- **Single-login (yes / no / not known):**
+- Where to revoke (provider and where to revoke only; no links with tokens, no session IDs):
+
+## Memory blocks pasted into settings
+
+- **Agent:**
+- **Where it was pasted (the settings field only):**
+- **User confirmed it saved in full (yes / no):**
+
+End of templates/05-connectors-logins-accounts.md: 23 lines.
+----- END OF FILE: templates/05-connectors-logins-accounts.md -----
+
+----- FILE: templates/06-sensitivity-register.md -----
+# 06 Sensitivity register
+
+Purpose: the user's sensitivity choice, truly sensitive items by kind and how each is handled, and what's left out by default. Agents read this first.
+
 No values here, ever. Values the user chose to store live in 06v. Secrets never go in the pack. Ordinary working details travel normally and aren't listed here.
 
 - **User's choice for truly sensitive data, in the plain words shown to the user (names only, no values — ask me when you need one / store the actual values / decide item by item):**
@@ -133,6 +189,7 @@ It isn't private: everyone who can read the pack can read it, so identifiers are
 - **Known losses:**
 - **Teammates it coordinates on this platform (per teammate:** inventory, pause, resume and revoke, each by the coordinator, by user checklist, or unavailable, see 8.6; or none):
 - **Ping channel and recorded sender (or none; no links with tokens):**
+- **Local mirrors installed on this platform (each: what it is, the pack file it mirrors, date last checked for drift; or none):**
 
 ## Connectors, website logins and sessions it created
 
@@ -152,6 +209,6 @@ Provider and where to revoke only; no links with tokens, no session IDs.
 | Private place for the manifest (read back word for word, 10.3) | | |
 | Removing pack sharing itself (10.5) | | |
 
-End of templates/translation-file.md: 42 lines.
+End of templates/translation-file.md: 43 lines.
 ----- END OF FILE: templates/translation-file.md -----
 ===== END OF PART 10 OF 10 =====

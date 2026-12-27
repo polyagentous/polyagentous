@@ -1,13 +1,25 @@
 POLYAGENTOUS SKILL, PART 9 OF 10
-Skill date: 22 December 2026. Lines between the markers: 207.
-Checksum: 8dbd6ad2ea0900c6cd455add8f7cab27ec84d8add64465e14aa1b731ebe6fc09 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 28 December 2026. Lines between the markers: 171.
+Checksum: 39c6b6c84b0e5de024bd4d6b9b861ed04c87211ff93f9db2d5aa7639be073e93 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 9 OF 10 =====
+- **Per-run OK:** a routine with a standing approval for an outgoing action but no such place, no hash yet or no hash tool at run time, still runs on time and prepares everything, then waits for the user's OK in the agent's own chat, showing the destination, the full outgoing text, attachments, the login used and when it was prepared. The OK covers only that prepared version: if the content, destination or timing changes materially, or the OK comes after the routine's tolerance window, it prepares again and asks again. Messages to the user there are unaffected. The OK always stays; if it's a burden, run that routine on an agent with a private place.
+
+End of references/safety/10-3-source-misuse-approvals.md: 14 lines.
+----- END OF FILE: references/safety/10-3-source-misuse-approvals.md -----
+
+----- FILE: references/safety/10-4-checklist.md -----
+# 10.4 One checklist, two moments
+
+Purpose: the compulsory checklist, before a handover and on takeover.
+
+Compulsory, run by the agent; the user sees only the result. It lives here, in this file, and is used before a handover (your current agent) and on takeover (your new agent, as the pack check). A closed list, no improvement suggestions. Only the blockers below stop it; everything else becomes an open item, and the result is reported as "Pack check passed; blockers: none; open items: [IDs or none]".
+**Blockers (stop):** a missing or unreadable core file; an unreadable ledger; a secret in the pack; a handover code that doesn't match, is expired or was reused; a confirmed pack-owner mismatch; a failed storage test; truly sensitive values stored against the user's recorded choice.
 **Open items (never stop the check):** a stale progress checkpoint; "destination confirmed: not yet" or a handoff still waiting to be pasted on arrival; paused routines before Go; an incomplete teammate roster; representative rather than exhaustive routine cards; missing proactive-delivery evidence; pending clean-up; a routine status marked "unclear, review later".
 1. Core files present. A stale checkpoint is an open item, and the agent that issued or replaced a handover code updates the checkpoint and changelog in the same step (2.5).
 2. Every active routine has a complete card, and every standing approval on it was confirmed by the user in this chat for that routine (one from another platform counts only once confirmed here).
 3. No secrets (non-negotiable 2); truly sensitive items follow the user's recorded choice (names only with no values, stored values, or item by item); exclusions respected.
 4. Security steps done or reminder set; actual access recorded.
-5. Ledger and changelog up to date, one canonical home per item.
+5. Ledger and changelog up to date, one canonical home per item; the user's skills, workflows, working preferences and lessons are in the pack (or named as not carried), local mirrors are listed in the translation file, and the drift check has run, with any drift an open item, never a silent overwrite.
 6. Before a handover only: pause plan ready, usage note made (what the chosen security level asks of the user day to day, in one line), check frequency stated, and the handover entry recorded (the code's check value, expiry, intended destination), plus a light restore test on one routine.
 7. With teammates only (8.6): roster and inventory confirmed, every moved routine and area has its "run by" (03 index, 07), teammate-held access in 05 with a revocation route or an accepted open item under 8.6, outward-sending routines flagged, and a way to pause and resume each one ready (the evidence is checked at 4.2).
 **Strict adds:** a freeze window around travel with a backup owner, sign-ins tested for writing, a restore test per risk type, and a paper rehearsal of handing back.
@@ -61,7 +73,8 @@ You don't need to open or edit these files; your agent maintains them.
 
 | File | What it holds |
 | --- | --- |
-| 01 Profile, rules & preferences | Who you are, the rules every agent follows, and how you like things done. |
+| 01 Profile, rules & preferences | Who you are, the rules every agent follows, how you like things done, and lessons learned. |
+| Skills & workflows (folder, only if you have any) | Your own skills and workflows, one file each. The pack copy is the original; copies installed on an agent's platform are mirrors of it. |
 | 02 Areas (only if needed) | Your areas of life and work, in more detail. |
 | 03 Routines | An index of your routines, then one card per routine. |
 | 04 Shared state (only if needed) | Small logs that more than one agent needs. |
@@ -81,7 +94,7 @@ Chapter and step only, never content. Cleared when a journey ends.
 - **Pending paste:**
 - **Date:**
 
-End of templates/00-index.md: 31 lines.
+End of templates/00-index.md: 32 lines.
 ----- END OF FILE: templates/00-index.md -----
 
 ----- FILE: templates/01-profile-rules-preferences.md -----
@@ -107,13 +120,19 @@ How the user likes things done, and how they write.
 
 -
 
+## Working preferences and lessons
+
+What has been learned about working with the user: what works, what to avoid, and corrections they have made. One lesson per line, each ending "from you, [date]" where the user said or confirmed it.
+
+-
+
 ## Areas
 
 Short headings for the user's areas of life and work, until 02 Areas is needed.
 
 -
 
-End of templates/01-profile-rules-preferences.md: 29 lines.
+End of templates/01-profile-rules-preferences.md: 35 lines.
 ----- END OF FILE: templates/01-profile-rules-preferences.md -----
 
 ----- FILE: templates/02-areas.md -----
@@ -154,59 +173,4 @@ One line per routine. Agents read this index and open only the cards that are du
 - **Timezone (pack rule, or an exception):**
 - **Next intended run:**
 - **Tolerance (flexible or exact):**
-- **Delivery destination:**
-- **Outgoing action and logins used (or none):**
-- **Approval (none / standing / always fresh):**
-- **Status (active / paused / unclear, review later):**
-
-The card records an approval; it never creates one. The card's hash sits only with the agent, never in the pack (10.3). Re-timing happens when the user says so, or at run time where the platform shows the timezone.
-
-End of templates/03-routines.md: 31 lines.
------ END OF FILE: templates/03-routines.md -----
-
------ FILE: templates/04-shared-state.md -----
-# 04 Shared state
-
-Purpose: small notes more than one agent needs, for example a log both agents add to. Created only when needed.
-
-Large, sensitive or fast-changing state stays outside the pack, with dated snapshots at handover.
-
-## Log
-
-| Entry ID | Date | Agent | Entry |
-| --- | --- | --- | --- |
-
-End of templates/04-shared-state.md: 12 lines.
------ END OF FILE: templates/04-shared-state.md -----
-
------ FILE: templates/05-connectors-logins-accounts.md -----
-# 05 Connectors, website logins & accounts
-
-Purpose: which services and websites each agent uses, with what access, and how to revoke it. Never passwords.
-
-Accounts are named by their real names or handles so agents don't confuse them; a full email address only where sharing needs it. Never passwords or secrets.
-
-## Connection or website login
-
-- **Service or site:**
-- **Account (real name or handle):**
-- **Owner agent (exactly one; side by side, from the agreed allocation in 4.3):**
-- **Used by (agent, or the teammate that holds it):**
-- **Actual access (and the user's choice, 1.7):**
-- **Single-login (yes / no / not known):**
-- Where to revoke (provider and where to revoke only; no links with tokens, no session IDs):
-
-## Memory blocks pasted into settings
-
-- **Agent:**
-- **Where it was pasted (the settings field only):**
-- **User confirmed it saved in full (yes / no):**
-
-End of templates/05-connectors-logins-accounts.md: 23 lines.
------ END OF FILE: templates/05-connectors-logins-accounts.md -----
-
------ FILE: templates/06-sensitivity-register.md -----
-# 06 Sensitivity register
-
-Purpose: the user's sensitivity choice, truly sensitive items by kind and how each is handled, and what's left out by default. Agents read this first.
 ===== END OF PART 9 OF 10 =====
