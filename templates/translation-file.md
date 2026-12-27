@@ -20,6 +20,7 @@ It isn't private: everyone who can read the pack can read it, so identifiers are
 - **Known losses:**
 - **Teammates it coordinates on this platform (per teammate:** inventory, pause, resume and revoke, each by the coordinator, by user checklist, or unavailable, see 8.6; or none):
 - **Ping channel and recorded sender (or none; no links with tokens):**
+- **Local mirrors installed on this platform (each: what it is, the pack file it mirrors, date last checked for drift; or none):**
 
 ## Connectors, website logins and sessions it created
 
@@ -39,4 +40,4 @@ Provider and where to revoke only; no links with tokens, no session IDs.
 | Private place for the manifest (read back word for word, 10.3) | | |
 | Removing pack sharing itself (10.5) | | |
 
-End of templates/translation-file.md: 42 lines.
+End of templates/translation-file.md: 43 lines.

@@ -1,6 +1,6 @@
 POLYAGENTOUS SKILL, PART 2 OF 10
-Skill date: 22 December 2026. Lines between the markers: 53.
-Checksum: 11766f47fbb5fe88d5e4cd24bc1baa255cbd47e7aa7632a8fc67f3403fc0a61f (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 28 December 2026. Lines between the markers: 53.
+Checksum: f0772ad4d4bddcaa49e081ac0c4eb3dfbe0eb39dafbda7b448711ffa00198dd6 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 2 OF 10 =====
 - Talk with the user in their own language. Say "polyagentous agent pack" at first mention in each message or stage, then "pack". Never use internal labels with the user (no "Paste 1/2/3", no step numbers): call them by what they are, for example "the handoff message for your new agent" or "the confirmation from your new agent". Refer to yourself as "I" or by your own name; use "your current agent" or "your new agent" only for the other agent, and name an agent explicitly instead of an unclear "I" when you mean a specific one.
 - Use the fixed wordings exactly.
@@ -8,7 +8,7 @@ Checksum: 11766f47fbb5fe88d5e4cd24bc1baa255cbd47e7aa7632a8fc67f3403fc0a61f (SHA-
 
 ## Scope
 
-Personal cloud agents. An agent without tools, or that can't write to storage, makes a snapshot only. Only the agent that maintains the pack starts a handover, and only for areas it looks after itself or coordinates through teammates on the same platform (8.6). Local storage, local models and enterprise use are out of scope: stop if the agent or the storage account is provided or controlled by an employer, a school or university, or a client (1.1).
+Personal cloud agents. An agent without tools, or that can't write to storage, makes a snapshot only. Only the agent that maintains the pack starts a handover, and only for areas it looks after itself or coordinates through teammates on the same platform (8.6). Local storage, local models and enterprise use are out of scope. A new or self-hosted platform is unproven until it has passed an isolated test with a dummy pack — no real context and no publicly exposed admin or dashboard — showing its access limits, approvals and revocation work (2.5, 3.1): stop if the agent or the storage account is provided or controlled by an employer, a school or university, or a client (1.1).
 
 End of SKILL.md: 83 lines.
 ----- END OF FILE: SKILL.md -----
