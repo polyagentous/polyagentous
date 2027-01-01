@@ -1,6 +1,6 @@
 POLYAGENTOUS SKILL, PART 6 OF 10
-Skill date: 30 December 2026. Lines between the markers: 88.
-Checksum: c30479b7bd97177a377ae2a81c889e71295c68bc55013974c02d6efd804929bb (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 1 January 2027. Lines between the markers: 81.
+Checksum: 3449a3ab54b600ece027a6553cc70a64f4809a1a20f262210ea50ada4135a95e (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 6 OF 10 =====
 - Whichever agent you tell to stop, roll back or change the goal, current or new, voids the code at once and gives you the provider-side revocation list below from your new agent's translation file.
 - Rollback (and also stop or change goal) means your current agent, straight away, explaining each stage in plain language before asking you to act:
@@ -23,7 +23,7 @@ Purpose: upkeep, resume, the fast lane, returns and third agents.
 **Bold** marks the recommended option.
 
 ## Afterwards
-- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a new or changed skill, workflow, working preference or lesson is captured the same way, automatically like memory, pack copy first and the local mirror refreshed from it in the same step. At each batched refresh and at every handover, a drift check compares each local mirror listed in the translation file against its pack file: drift is reported as counts and names, the pack wins, and mirrors are refreshed from it unless the user confirms in chat that a local change was intended, in which case the pack is updated first — never a silent overwrite, and never a mirror-sync routine; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks, upkeep and backups are batched at the stated frequency. Each check reads only the changelog entries after the agent's last-read entry ID, then updates its own last-read entry ID in the ledger in the same step (its own appends count too, so it never re-reads or misses its own changes), the index lines at the top of 03 and 07, and the cards or entries that are due (9).
+- **Upkeep:** the pack is updated when the user changes a decision in chat, with a changelog entry; a new or changed skill, workflow, working preference or lesson is captured the same way, automatically like memory, pack copy first and the local mirror refreshed from it in the same step. At each batched refresh and at every handover, a drift check compares each local mirror listed in the translation file against its pack file: drift is reported as counts and names, the pack wins, and mirrors are refreshed from it unless the user confirms in chat that a local change was intended, in which case the pack is updated first — never a silent overwrite, and never a mirror-sync routine; a change to 01, or a substantive change to a routine, is shown as before and after and needs their yes; bookkeeping isn't (10.3). Checks/upkeep/backups are batched. Each check reads changelog entries after its last-read ID, updates that ID in the ledger same step, plus 03/07 index lines and due cards/entries (9). Lint stale, contradictory or superseded items as Add / Delete / Edit plainly, why + recommendation; label explored / decided / superseded (explored is not policy). Low-risk bookkeeping may be assumed if clearly communicated; sensitive, identity, ownership or routine changes need the user's yes. Delete obsolete items, do not only add. Keep lint short/grouped, material items only; decided/superseded labels never authorise execution or deletion; superseded is history, never current instruction.
 - **Reminders:** the Level 1 reminder repeats until two-factor is confirmed. Then values the user chose to store are added under their recorded choice, catch-all or item by item (2.3).
 - **Opt-ins:** stored values are listed by kind only, never their values, for keep-or-remove before the handoff message at every handover (2.5).
 
@@ -83,11 +83,4 @@ End of references/fixed-wordings/paste-2-handoff.md: 21 lines.
 # The confirmation message
 
 Purpose: the confirmation, word for word. The agents fill in the brackets.
-
-From your new agent, pasted back into any chat with your current agent that can open the pack.
-~~~
-POLYAGENTOUS HANDOFF COMPLETE
-All set. Here's what I've taken over.
-Handover code: [code]
-Pack version: [ID of the changelog entry this handover started from]
 ===== END OF PART 6 OF 10 =====

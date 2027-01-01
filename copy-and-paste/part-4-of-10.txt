@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 4 OF 10
-Skill date: 30 December 2026. Lines between the markers: 32.
+Skill date: 1 January 2027. Lines between the markers: 32.
 Checksum: 4b77020848cbb3cc8827cdf8c9c44e0f42719db69cabf5c08ba94b9c8c79d5bc (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 4 OF 10 =====
 - **New or self-hosted destination:** before any handoff message, if the destination platform is new to the user or self-hosted, it is treated as unproven: recommend an isolated test first, with a dummy pack and no real context and no publicly exposed admin or dashboard, showing its access limits, approvals and revocation work; only then hand over the real pack. The user's choice and the test outcome go in the ledger as an open item until done.

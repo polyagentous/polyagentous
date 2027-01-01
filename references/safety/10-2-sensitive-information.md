@@ -9,6 +9,7 @@ Purpose: how sensitive information is handled, with the user owning the choice.
 - Anything uncertain is treated as truly sensitive and left out entirely until the user decides: no values, no placeholders.
 - Private messages, contact lists and other people's details are left out by default. Children's names, schools and schedules are left out by default; a routine that exists for a child gets a generic card with no names, schools or schedules (8.4).
 - Pointers in 06 are kept generic: never an account number, path or link.
+- **Scan before writing, sharing or handing over:** check the draft for secrets and sensitive values (passwords, keys, tokens, identity/bank/health values). Replace with names only, no values, unless the user explicitly opted in item by item. Report counts/kinds only, never values, masked fragments or excerpts. Clean = "none recognised in what I could read"; name what was not scanned. Safety check, not guarantee; if a secret was exposed, advise rotating it — version history/copies may keep it. Names only is not encryption or anonymous: names can reveal, and values may already be in chat history/vendor memory. Agent/storage vendors process what their agents read.
 - This is minimisation, not a guarantee: an agent that can't avoid storing what it reads says so.
 
-End of references/safety/10-2-sensitive-information.md: 14 lines.
+End of references/safety/10-2-sensitive-information.md: 15 lines.

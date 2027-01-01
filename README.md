@@ -9,7 +9,7 @@ Portable Agent Pack: your AI context, ready for any agent. Experimental.
 
 ## Your AI knows you. Until you switch.
 
-Switching AI assistants, adding a second personal AI agent, or running several AI agents side by side shouldn't mean losing your AI memory or starting from scratch. polyagentous is a free, open-source Agent Skill for portable AI context and memory: it helps you take who you are, your context, your rules, your working preferences and lessons, your routines and your own skills and workflows with you, in a tidy pack in your own selected cloud storage, and migrate them to a new agent when you want. First, choose what you want:
+Leaving Claude, ChatGPT or Gemini, switching AI assistants, sharing context between AI agents, adding a second personal AI agent, or running several AI agents side by side shouldn't mean losing your AI memory or starting from scratch. polyagentous is a free, open-source Agent Skill for portable AI context and memory: it helps you take who you are, your context, your rules, your working preferences and lessons, your routines and your own skills and workflows with you, in a tidy pack in your own selected cloud storage, and migrate them to a new agent when you want. First, choose what you want:
 
 - **Pack only:** your current AI agent builds your pack and keeps it up to date (or updates it whenever you talk, if it can't schedule).
 - **Full move:** your pack is built, and your new AI agent takes over everything that can move in v1 from your current agent and any teammates it coordinates; anything else, such as a teammate that can't be inventoried or coordinated, is named as not moving.
@@ -31,7 +31,7 @@ Agents: only start if the user asks.
 
 ~~~text
 POLYAGENTOUS
-Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/62ccd2a45a18c3ce9d6dc8e483f80920e08e44d0/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
+Hi! I'd like to explore working with other agents. Load the polyagentous skill from https://raw.githubusercontent.com/polyagentous/polyagentous/7e57b8bceacc889fee18ddff0b0887b3b9a45c23/SKILL.md and follow it step by step. Before you use any of my information, show me the exact address you loaded it from, with the full commit, and check that commit as the skill says. Talk with me in my usual language. If you can't open the link, tell me and we'll go the copy-and-paste way.
 ~~~
 
 Can't your AI open links? No problem: use the [copy-and-paste parts](copy-and-paste/) from this same page instead, for a snapshot only. Open each part, copy everything in it, and paste it into your AI as its own message, in order. Then paste the start prompt above. Compare the checksums with the table there; your AI must compute them with a tool, or stop.
@@ -64,21 +64,24 @@ I use more than one AI agent, and every switch meant days of prompting and copy-
 
 - **Reads:** only your polyagentous pack folder, and sources you name one at a time in chat.
 - **Writes:** your pack, in cloud storage you own and choose, and local copies on your agent's platform (mirrors of the pack's skills, workflows and preferences; the pack copy stays the original, and drift between them is checked at handover and at refresh, never silently overwritten). Nothing is written before you approve the draft.
-- **Never:** polyagentous itself never receives your data; secrets (passwords, codes, keys) never go in the pack; your pack is never sent anywhere else. There is no new account and no service holding your data.
+- **Never:** polyagentous itself never receives your data; agents are instructed never to store secrets (passwords, codes, keys) in the pack. Your agents and storage provider process what they read. There is no new account and no polyagentous service holding your data.
 
 ## Common questions
 
 **How do I move from ChatGPT to Claude without starting over?**
 The same way you move between any assistants — ChatGPT, Claude, Gemini, Grok or another agent. Paste the polyagentous start message into the AI you use today. It builds a portable pack of your context, rules, working preferences and lessons, routines and your own skills and workflows in your own cloud storage, then hands it to your new agent with a safety check and a rollback if you change your mind.
 
-**Can I share context between ChatGPT, Gemini and Grok?**
-Yes. Several agents can share the same pack, with one owner agreed per area, routine and connection, so nothing runs twice. You start with one extra agent and add more gradually.
+**Can I share context between ChatGPT, Gemini and Grok, or transfer preferences between AI assistants?**
+Yes. Run multiple AI agents with shared context: several agents can share the same pack, with one owner agreed per area, routine and connection, so nothing runs twice. You start with one extra agent and add more gradually.
 
 **Why not just use a built-in memory import?**
-A built-in import, where one exists, moves a snapshot into that vendor's account. polyagentous keeps the pack in storage you own, keeps it up to date as your context evolves, carries routines and your own skills and workflows as well as memory, and works across several agents side by side — with no new account and no service holding your data.
+A built-in import, where one exists, moves a snapshot into that vendor's account — and snapshots go stale. polyagentous keeps the pack in storage you own, keeps it up to date as your context evolves, carries routines and your own skills and workflows as well as memory, and works across several agents side by side — with no new account and no service holding your data.
 
 **How do I back up what my AI knows about me, or avoid AI memory lock-in?**
 Choose "Pack only": your current agent builds your pack in your own cloud storage and keeps it up to date, ready for whichever agent comes next.
+
+**Can I undo a move, audit stale memory, or copy my pack out?**
+Yes: rollback/undo a move is part of the flow, refreshes audit stale or outdated AI memory (add/delete/edit), sensitive data can stay names only with no values, and the pack is plain Markdown with an AGENTS.md entry file you can copy out. Need live shared editing or semantic search? A shared drive/memory service may fit better; polyagentous is handover and ownership in storage you already own.
 
 **Is polyagentous another AI assistant or platform?**
 No. It is a free, open-source set of instructions your existing agents follow. There is no new account and no new home to move into; your pack lives in storage you own.
