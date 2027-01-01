@@ -13,6 +13,6 @@ In this order:
 - **Cut access only:** everything above, except deleting memory entries and the paused originals.
 - **Full reset:** everything above, named memory entries and paused originals included.
 
-On rollback, stop or change of goal, you first get the revocation list to copy or export, from whichever agent you told or from your new agent; then sharing and the code are revoked straight away, and the translation file goes last (4.3).
+Rollback restores context, not actions already taken (messages, bookings, routines run); revocation/rollback do not erase copies already read or mirrored; a handover code is not authentication or approval. Say so. On rollback, stop or change of goal, you first get the revocation list to copy or export, from whichever agent you told or from your new agent; then sharing and the code are revoked straight away, and the translation file goes last (4.3).
 
 End of references/safety/10-5-revocation.md: 18 lines.
