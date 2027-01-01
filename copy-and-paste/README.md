@@ -13,19 +13,19 @@ Each part says its number, the skill date, how many lines it holds and its own c
 
 The checksum is the SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation. The same checksums are listed below.
 
-Skill date: 30 December 2026.
+Skill date: 1 January 2027.
 
 | Part | SHA-256 checksum |
 | --- | --- |
-| [Part 1 of 10](part-1-of-10.txt) | f51eabfbf5d60afb44987c86f7f8b1c8a0e56fc293b2c6c5c3d2a8ecbbff14e3 |
-| [Part 2 of 10](part-2-of-10.txt) | 0f13eec715eaa970408507d79cab1106e87cae527df28c2070e864a3bd71810a |
-| [Part 3 of 10](part-3-of-10.txt) | 32a168ed418dcf41e26e9ea3252c717d948dd4979751bf6d6618d2cbdab6fd83 |
+| [Part 1 of 10](part-1-of-10.txt) | 067ee60706974bd9319f50393645971a28e23f5daab62166e6b33a64055c2d8e |
+| [Part 2 of 10](part-2-of-10.txt) | 3aac1e7118e4a0b63fb0f83588c915e704d2bf1cf9dc8ddec40b51a840ff5d05 |
+| [Part 3 of 10](part-3-of-10.txt) | bc9b7788ff0baa05dc7f19acab544da6d175663b32c89a8da390451794ded44e |
 | [Part 4 of 10](part-4-of-10.txt) | 4b77020848cbb3cc8827cdf8c9c44e0f42719db69cabf5c08ba94b9c8c79d5bc |
 | [Part 5 of 10](part-5-of-10.txt) | be5d6ceab71c7071715dadfad26e4cb28b726d9ebfc2ea7d03abae2cc413198b |
-| [Part 6 of 10](part-6-of-10.txt) | c30479b7bd97177a377ae2a81c889e71295c68bc55013974c02d6efd804929bb |
-| [Part 7 of 10](part-7-of-10.txt) | 2bf2247bedbf37fa3fe8c8ca80f199eb5dbea9cd7ce36b1677fe5feaf01e49f2 |
-| [Part 8 of 10](part-8-of-10.txt) | a260041ed529c49293120ec2eca85a173594bad8e6ac783e15fe2192dad43dce |
-| [Part 9 of 10](part-9-of-10.txt) | f9f9801f6433498fcf0e9eaf99d583c8ab8e0c03ff75f7f11122ce3cf1607daf |
-| [Part 10 of 10](part-10-of-10.txt) | f9f69ee608af16f30702a0ecb7067bc57abedc716a1cecfdc2b260fb032b2120 |
+| [Part 6 of 10](part-6-of-10.txt) | 3449a3ab54b600ece027a6553cc70a64f4809a1a20f262210ea50ada4135a95e |
+| [Part 7 of 10](part-7-of-10.txt) | 6de7959d9be5ff390968a5b455a90d7c723c990069ba20390c234c0699f9d8fa |
+| [Part 8 of 10](part-8-of-10.txt) | bd72acdf232baa19423b497c2332d18ba09f9321c1af54ee755d5e2d93e57ce1 |
+| [Part 9 of 10](part-9-of-10.txt) | 0fff21b0bcacb74f70c61477f855cd0f6228a1a3fe6d0ed837300c242ba78fe5 |
+| [Part 10 of 10](part-10-of-10.txt) | 633b56f4f85ef19ea22a07b000a141547b3124a3cbfe7401ef3af284d7db2053 |
 
 These parts are generated from SKILL.md, references and templates by tools/copy_and_paste.py. Don't edit them by hand.

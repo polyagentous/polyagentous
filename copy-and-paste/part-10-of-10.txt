@@ -1,7 +1,12 @@
 POLYAGENTOUS SKILL, PART 10 OF 10
-Skill date: 30 December 2026. Lines between the markers: 304.
-Checksum: f9f69ee608af16f30702a0ecb7067bc57abedc716a1cecfdc2b260fb032b2120 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
+Skill date: 1 January 2027. Lines between the markers: 309.
+Checksum: 633b56f4f85ef19ea22a07b000a141547b3124a3cbfe7401ef3af284d7db2053 (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 10 OF 10 =====
+| 01 Profile, rules & preferences | Who you are, the rules every agent follows, how you like things done, and lessons learned. |
+| Skills & workflows (folder, only if you have any) | Your own skills and workflows, one file each. The pack copy is the original; copies installed on an agent's platform are mirrors of it. |
+| 02 Areas (only if needed) | Your areas of life and work, in more detail. |
+| 03 Routines | An index of your routines, then one card per routine. |
+| 04 Shared state (only if needed) | Small logs that more than one agent needs. |
 | 05 Connectors, website logins & accounts | Which services and websites each agent uses, with what access. Never passwords. |
 | 06 Sensitivity register | Highly sensitive items by kind, and where they're kept. Read first. |
 | 06v Opted-in values (only if needed) | Only the values you chose to keep in the pack. |
@@ -110,7 +115,7 @@ End of templates/03-routines.md: 31 lines.
 ----- FILE: templates/04-shared-state.md -----
 # 04 Shared state
 
-Purpose: small notes more than one agent needs, for example a log both agents add to. Created only when needed.
+Purpose: small notes more than one agent needs, Created only when needed.
 
 Large, sensitive or fast-changing state stays outside the pack, with dated snapshots at handover.
 

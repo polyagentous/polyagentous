@@ -1,5 +1,5 @@
 POLYAGENTOUS SKILL, PART 5 OF 10
-Skill date: 30 December 2026. Lines between the markers: 50.
+Skill date: 1 January 2027. Lines between the markers: 50.
 Checksum: be5d6ceab71c7071715dadfad26e4cb28b726d9ebfc2ea7d03abae2cc413198b (SHA-256 of the lines between the start and end markers, each with trailing whitespace removed, joined with line feeds, no final line feed, blank lines at the start and end ignored, encoded as UTF-8 without Unicode normalisation).
 ===== START OF PART 5 OF 10 =====
 - **Routine capability gate, first, before the confirmation message:** if routines are moving, I check plainly, including plan limits: if free-tier or rate limits could stop a routine, say so before Go, offer keep or move fewer, never assume an upgrade. Can I schedule every moving routine, deliver proactively, verify next-run times and destinations, and handle exclusive-use logins? Platform-reported, and tested as far as possible. Paused routines before Go are expected and are not judged here. If I can't do any part, I say so now, not after Go, and offer **Continue, no routines move** / Stop here, your current agent stays in charge. Routines are never described as "ready" unless I can actually prepare and verify them; if the user continues without routines, the confirmation says pack contents and storage are taken over and routines remain with your current agent.
